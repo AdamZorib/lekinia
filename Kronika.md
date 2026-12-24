@@ -414,7 +414,7 @@ Już Pomorze. W 1968 roku drogę stąd do Łękini wpisano do urzędowego spis
 
 Następna stacja w stronę Miastka, za dawną granicą. [18](https://www.digitale-sammlungen.de/de/view/bsb10000742?page=23) [46](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135)
 
-**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Starzno](https://adamzorib.github.io/starzno/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Starzno](https://adamzorib.github.io/starzno/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od torów do jeziora
 
