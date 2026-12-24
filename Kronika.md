@@ -214,23 +214,23 @@ Na przełomie kwietnia i maja 1969 roku przyjechał tu cały pułk myśliwski 
 
 W marcu 2001 roku mieszkańcy spotkali się z wójtem. Były dwa tematy: wielka chlewnia i ośrodek dla uzależnionych w dawnych koszarach. Część ludzi bała się, że do ośrodka przyjadą zakażeni HIV, i wolała już świnie. Są odporne na AIDS, komentowano na sali. Chlewni też się bano, bo oznaczała zapach i ciężarówki. Kiedy takie przejeżdżają, mówił jeden z mężczyzn, „grzejniki aż podskakują”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
-Wójt był przeciw ośrodkowi, ale po dwóch tygodniach zmienił zdanie. Dziesięciu z dwunastu obecnych radnych zagłosowało za zmianą planu, która na to pozwalała. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) Pierwsi pacjenci przyjechali 4 marca 2002 roku. Jesienią trzydziestu ochotników z Ameryki przez tydzień robiło z żołnierskich sal małe pokoje. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Dziesięć lat później ośrodek działał nadal. [6](https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_16%E2%80%93ty_Zjazd_Absolwent%C3%B3w_Teen_Challenge.JPG)
+Wójt był przeciw ośrodkowi, ale po dwóch tygodniach zmienił zdanie. Dziesięciu z dwunastu obecnych radnych zagłosowało za zmianą planu, która na to pozwalała. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) „Ostatecznie powstała zarówno ferma, i ośrodek”, napisała gazeta pod koniec roku. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) Pierwsi pacjenci przyjechali 4 marca 2002 roku. Jesienią trzydziestu ochotników z Ameryki przez tydzień robiło z żołnierskich sal małe pokoje. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Dziesięć lat później ośrodek działał nadal. [6](https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_16%E2%80%93ty_Zjazd_Absolwent%C3%B3w_Teen_Challenge.JPG)
 
 ### Pieczarki startują
 
-Na opuszczonym lotnisku odbarwiano olej opałowy i sprzedawano go jako paliwo do samochodów. W 2005 roku stanęło za to przed sądem jedenaście osób. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) Wyroku nie sprawdziliśmy.
+Na opuszczonym lotnisku odbarwiano olej opałowy i sprzedawano go jako paliwo do samochodów. Pod koniec listopada 2001 roku wykryła to policja z Człuchowa. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67378) W 2005 roku stanęło za to przed sądem jedenaście osób. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) Wyroku nie sprawdziliśmy.
 
-Potem przyszły grzyby. W hangarach po myśliwcach rosły pieczarki, które trafiały do Holandii i Belgii. „Pieczarki startują z lotniska”, napisała gazeta w 2007 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Najpewniej prowadziła je spółka Pomeranian Mushrooms z Pieniężnicy. Upadła, a w styczniu 2020 roku ogłoszono plan ostatniego podziału jej majątku. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
+Potem przyszły grzyby. W hangarach po myśliwcach rosły pieczarki, które trafiały do Holandii i Belgii. „Pieczarki startują z lotniska”, napisała gazeta w 2007 roku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Najpewniej prowadziła je spółka Pomeranian Mushrooms z Pieniężnicy. Upadła, a w styczniu 2020 roku ogłoszono plan ostatniego podziału jej majątku. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
 
 ### Plaża i bociany
 
-Wiosną 2009 roku mieszkańcy oczyścili dwieście metrów brzegu jeziora. Pięć tysięcy złotych dał Poldanor, ta sama firma, która planowała chlewnię. Reszta to była ich praca. Zrobili zjazd do plaży, postawili stoły i na koniec zapalili ognisko. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) Rok później, w czerwcu, przeszła nawałnica. Zerwała część dachu i strąciła gniazdo bocianów. Dwa młode zginęły, a matka była ranna. Jedną stodołę trzeba było rozebrać. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+Wiosną 2009 roku mieszkańcy oczyścili dwieście metrów brzegu jeziora. Pięć tysięcy złotych dał Poldanor, ta sama firma, która planowała chlewnię. Reszta to była ich praca. Zrobili zjazd do plaży, postawili stoły i na koniec zapalili ognisko. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) Rok później, w czerwcu, przeszła nawałnica. Zerwała część dachu i strąciła gniazdo bocianów. Dwa młode zginęły, a matka była ranna. Jedną stodołę trzeba było rozebrać. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
 
 ### Jakby była niedziela
 
-W tym samym czerwcu skończono obwodnicę. Budowano ją od kwietnia. Droga dla ciężarówek omija wieś od zachodu. „Przez te ciężarówki pękały nam domy”, mówiła członkini rady sołeckiej. Wszyscy dziwili się, że tak mała miejscowość ma własną obwodnicę. Rowerzystów tiry „zdmuchiwały z drogi”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+W tym samym czerwcu skończono obwodnicę. Budowano ją od kwietnia. Droga dla ciężarówek omija wieś od zachodu. „Przez te ciężarówki pękały nam domy”, mówiła członkini rady sołeckiej. Wszyscy dziwili się, że tak mała miejscowość ma własną obwodnicę. Rowerzystów tiry „zdmuchiwały z drogi”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
-Po otwarciu w dni robocze zrobiło się cicho. Żartowano, że jest tak, „jakby była niedziela”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) W 2021 roku mieszkało tu 229 osób. [1](https://www.polskawliczbach.pl/wies_Lekinia)
+Po otwarciu w dni robocze zrobiło się cicho. Żartowano, że jest tak, „jakby była niedziela”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) W 2021 roku mieszkało tu 229 osób. [1](https://www.polskawliczbach.pl/wies_Lekinia)
 
 ## Kalendarium
 
@@ -286,19 +286,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1969** — Pułk z Redzikowa na zapasowym lotnisku. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857)
 
-**1991** — Ostatnie pociągi. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+**1991** — Ostatnie pociągi. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
 **III 2001** — Zebranie o chlewni i ośrodku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
-**4 III 2002** — Pierwsi pacjenci ośrodka. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+**4 III 2002** — Pierwsi pacjenci ośrodka. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
-**2007** — Pieczarki w hangarach po myśliwcach. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+**2007** — Pieczarki w hangarach po myśliwcach. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
-**V 2009** — Mieszkańcy kończą porządki nad jeziorem. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354)
+**V 2009** — Mieszkańcy kończą porządki nad jeziorem. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354)
 
-**11 VI 2010** — Nawałnica. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+**11 VI 2010** — Nawałnica. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
 
-**VI 2010** — Obwodnica gotowa. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+**VI 2010** — Obwodnica gotowa. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
 ## Liczby, nazwy, osoby
 
@@ -372,7 +372,7 @@ Szukaj zestawu *Lanken, Kreis Schlochau*. Uważaj na dwie inne wsie. *Lanken, Kr
 
 Od 1874 roku urząd stanu cywilnego był w Koczale (*Flötenstein*). [34](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Tam też była parafia katolicka. Ewangelicy jeszcze w 1885 roku należeli do Świeszyna (*Schwessin*) na Pomorzu. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później mieli już parafię w Koczale. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Sprawami sądowymi zajmował się Biały Bór (*Baldenburg*). [28](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [72](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -404,11 +404,11 @@ W 1635 roku tutejszy młynarz miał mleć ludziom z Łękini za pół miarki.
 
 ### Pieniężnica (Penkuhl)
 
-Między nią a Łękinią było po wojnie zapasowe lotnisko. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
+Między nią a Łękinią było po wojnie zapasowe lotnisko. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
 
 ### Przeradz (Heinrichsdorf)
 
-Już Pomorze. Od 1968 roku prowadzi stąd do Łękini droga numer 391. [60](https://polona.pl/preview/da11fc27-1fb9-4667-9e4d-a52f17b826e7)
+Już Pomorze. W 1968 roku drogę stąd do Łękini wpisano do urzędowego spisu pod numerem 391. [60](https://polona.pl/preview/da11fc27-1fb9-4667-9e4d-a52f17b826e7)
 
 ### Słosinko (Reinfeld-Hammer)
 
@@ -640,34 +640,40 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 62. [Dziennik Człuchowski nr 11, 16 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) · PL  
    „Odporne świnie”: zebranie w Łękini o fermie i o ośrodku w dawnych koszarach. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Dziennik Człuchowski nr 13, 30 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) · PL  
+63. [Dziennik Człuchowski, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
+   Podsumowanie roku: „Ostatecznie powstała zarówno ferma, i ośrodek”. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [Dziennik Człuchowski, 11 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67378) · PL  
+   „Posiedzą za olej”: przetwórnię w dawnej jednostce w Łękini policja wykryła pod koniec listopada 2001 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Dziennik Człuchowski nr 13, 30 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) · PL  
    „Dziesięć razy »tak«”: radni zgadzają się na ośrodek w koszarach. — Tekst rozpoznany maszynowo · XII 2026
 
-64. [Dziennik Człuchowski, 25 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
+66. [Dziennik Człuchowski, 25 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
    „Chrześcijański odwyk”: trzydziestu amerykańskich wolontariuszy remontuje ośrodek w Łękini. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Dziennik Człuchowski nr 8, 25 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) · PL  
+67. [Dziennik Człuchowski nr 8, 25 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) · PL  
    „Na razie jest lotnisko”: spór o podatek za około trzysta hektarów lotniska między Pieniężnicą a Łękinią. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Dziennik Człuchowski, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+68. [Dziennik Człuchowski, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
    Wodociąg i kanalizacja Łękini, sieć telefoniczna, remont świetlicy; proces o barwienie paliwa na dawnym lotnisku. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Dziennik Człuchowski, 9 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
+69. [Dziennik Człuchowski, 9 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
    „Pieczarki startują z lotniska”: hale, eksport, uprawa w dawnych hangarach myśliwców. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Dziennik Człuchowski, 15 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) · PL  
+70. [Dziennik Człuchowski, 15 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) · PL  
    Mieszkańcy porządkują dwieście metrów brzegu jeziora. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Dziennik Człuchowski, 18 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631) · PL  
+71. [Dziennik Człuchowski, 18 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631) · PL  
    Zerwany dach, rozebrana stodoła i strącone gniazdo bocianów w Łękini. — Tekst rozpoznany maszynowo · XII 2026
 
-70. [Dziennik Człuchowski, 17 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
+72. [Dziennik Człuchowski, 17 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
    S. 9, cykl „Sołectwo pod lupą”: Łękinia, 197 zameldowanych, obwodnica, jezioro, lotnisko, kolej. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Głos Pomorza, I 2020, obwieszczenie sądu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594) · PL  
+73. [Głos Pomorza, I 2020, obwieszczenie sądu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594) · PL  
    Końcowy podział masy upadłości Pomeranian Mushrooms sp. z o.o. w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
