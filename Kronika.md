@@ -194,7 +194,7 @@ Północna część wsi. Przy lewej krawędzi przystanek, zaznaczony literami �
 
 Wieś ciągnęła się wzdłuż jednej drogi. Między nią a Koczałą było boisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) W 1939 roku działały pięćdziesiąt trzy gospodarstwa. Wiele dziewcząt jeździło na sezon do fabryki konserw, a chłopcy do cegielni, czasem aż do Meklemburgii. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
-O latach 1933–1945 nie znaleźliśmy nic poza liczbą mieszkańców. Nie wiemy też, kiedy dokładnie wszedł tu front.
+O latach 1933–1945 wiemy bardzo mało. Na początku marca 1945 roku wieś zajęła radziecka 19. armia. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy.
 
 ## Od 1945 · Radar, myśliwce, pieczarki
 
@@ -279,6 +279,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1926** — Piorun zabija córkę kolejarza. [50](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
 
 **1 V 1927** — Wspólna szkoła, 78 dzieci. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+
+**III 1945** — Wieś zajmuje 19. armia. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — 42 rodziny polskie i 25 ukraińskich. [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -675,6 +677,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+75. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku. Łękinia na początku marca, razem z Bielskiem i Koczałą, 19. armia. Numery dni w marcu są w odczycie nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
