@@ -22,7 +22,7 @@ Za wsią było jezioro Lankyn. Nowi panowie mogli w nim łowić, ale z zastrze
 
 ### Pusty czas
 
-Potem wieś znika z dokumentów na ponad dwieście lat. Według Manfreda Vollacka, który opisał dzieje powiatu, zburzono ją w 1411 roku w czasie polskiego najazdu, a resztę zniszczyły następne wojny. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Dokumentu na to nie wskazał. Walter Maas widział dwie możliwości: albo wsi z 1354 roku nie założono, albo zginęła w wojnie trzynastoletniej. [3](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=96) Nie wiemy.
+Po 1354 roku wieś znika z dokumentów na ponad dwieście lat. Według Manfreda Vollacka, który opisał dzieje powiatu, zburzono ją w 1411 roku w czasie polskiego najazdu, a resztę zniszczyły następne wojny. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Dokumentu na to nie wskazał. Walter Maas widział dwie możliwości: albo wsi z 1354 roku nie założono, albo zginęła w wojnie trzynastoletniej. [3](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=96) Nie wiemy.
 
 ## 1454–1772 · Wieś od nowa
 
