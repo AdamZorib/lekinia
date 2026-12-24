@@ -1,0 +1,675 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Korzec owsa
+
+Łękinia leży trzy kilometry na zachód od [Koczały](https://adamzorib.github.io/koczala/). [1](https://www.polskawliczbach.pl/wies_Lekinia) Do 1945 roku nazywała się Lanken. W powiecie złotowskim i koło Lipnicy też były wsie o tej nazwie. Dziś obie nazywają się Łąkie. Ich dziejów tu nie opisujemy. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) [39](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+### „Rola jest tam chora”
+
+16 listopada 1354 roku wielki mistrz Winrich von Kniprode był w Człuchowie. Nadał tam szesnaście [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „naszemu wiernemu” Klausowi Prusowi i jego bratankom. Byli to Petir, Cuniken, Mylos, Walther, Meynken i Hankin. W zamian mieli służyć zbrojnie na wyprawach i pomagać przy budowie zamków. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Za ziemię oddawano zwykle zboże. Tu mistrz zrobił wyjątek. „Und wenne ouch der ackir do-selbins cranck ist”, zapisał pisarz: ponieważ rola jest tam chora. Słowo „cranck” znaczyło wtedy przede wszystkim „słaba, licha”. Wystarczyło dawać z łanu [korzec](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa na świętego Marcina. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„Zcu Lankyn”](assets/przywilej1354.webp)
+
+Dokument wielkiego mistrza dla Klausa Prusa w druku z 1921 roku. W środku słowa o chorej roli. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Ryby dla jednego stołu
+
+Za wsią było jezioro Lankyn. Nowi panowie mogli w nim łowić, ale z zastrzeżeniem. Miał to robić „jeden człowiek”, małym sprzętem i tylko na potrzeby swojego stołu. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Kto w okolicy mógł łowić i na jakich warunkach, zebraliśmy na stronie [Ryby i miód](https://adamzorib.github.io/czarne/ryby-i-miod.html).
+
+### Pusty czas
+
+Potem wieś znika z dokumentów na ponad dwieście lat. Według Manfreda Vollacka, który opisał dzieje powiatu, zburzono ją w 1411 roku w czasie polskiego najazdu, a resztę zniszczyły następne wojny. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) Dokumentu na to nie wskazał. Walter Maas widział dwie możliwości: albo wsi z 1354 roku nie założono, albo zginęła w wojnie trzynastoletniej. [3](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=96) Nie wiemy.
+
+## 1454–1772 · Wieś od nowa
+
+### Dwieście talarów i osiem lat
+
+2 listopada 1598 roku starosta Stanisław Latalski sprzedał sołectwo „w nowej wsi Lancken”. Kupili je Martin Koneffke i Andres Kumißke. Zapłacili w gotówce dwieście [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) i dostali po trzy łany. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Mieli znaleźć „dobrych miejscowych ludzi” na trzydzieści dwa łany. Przez osiem lat nikt nie musiał niczego płacić. Potem gospodarz dawał z łanu cztery guldeny i trzy dni pracy w żniwa. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![„Im Newen Dorffe Lancken”](assets/zalozenie1598.webp)
+
+Początek dokumentu dla dwóch sołtysów nowej wsi. Druk z 1935 roku. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Sołtysi mogli łowić w jeziorze małym sprzętem „na potrzeby swojego stołu”. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Minęły dwieście czterdzieści cztery lata, a warunek był prawie ten sam. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Miód z pola
+
+Martin Kanthak z Łękini i młynarz z Koczały mieli wspólnie pół boru w części sąpolskiej. Co roku należał się za niego miód. Nie mieli go skąd brać, bo bór był „do hodowli pszczół niezdatny”. 28 października 1620 roku wojewoda Jan Weiher pozwolił im go wykarczować i zrobić pole. Dęby, buki i sosny miały zostać. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Czynsz też został. Od tej pory miód trzeba było płacić z roli. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Dziewięć lat później potwierdził to król. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![Bór, który nie nadaje się na pszczoły](assets/miod1620.webp)
+
+Zgoda Jana Weihera dla młynarza i Martina Kanthaka. Druk z 1935 roku. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Nazwisko Kanthak wraca w tej kronice przez trzysta lat. Czy to zawsze była jedna rodzina, źródła nie mówią.
+
+### Gdzie mleć zboże
+
+Kościół we wsi wymieniono w 1617 roku. Więcej o nim nie wiemy. Szesnaście lat później Łękinia należała już do parafii w Koczale. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Łany plebańskie przypisano jednak w 1664 roku kościołowi w Pieniężnicy. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+We wrześniu 1635 roku wojewoda Melchior Weiher umówił się z młynarzem z Hamru. Młynarz miał mleć poddanym z Łękini, [Pieniężnicy](https://adamzorib.github.io/pienieznica/) i [Brzezia](https://adamzorib.github.io/brzezie/) za pół zwykłej miarki. Każdy poddany oddawał za to zamkowi trzy korce żyta na rok. Młynarz płacił zamkowi trzydzieści złotych i tuczył dwa wieprze. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Dwóch z dwunastu
+
+Po wojnie ze Szwedami przyjechali urzędnicy króla. „Nad pomorską granicą w gruntach piaszczystych leży”, zapisali. Przed wojną było tu dwunastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Zostało dwóch. Pracowali na pańskim, ale czynszu nie płacili. Sołtysom „prawa pogorzały”, czyli spaliły się dokumenty. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Teraz jest gburow 2”](assets/lustracja1664.webp)
+
+Opis wsi „Łankien” po wojnie ze Szwedami. Druk z 1938 roku. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Dwie karczmy „spustoszały cale”. Trzecia działała, a karczmarz sprzedawał w niej pańskie piwo. Mieszkało tu jeszcze pięciu ogrodników, ludzi z małym polem. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Gęsi, kury i jajka
+
+16 lipca 1696 roku spisano „Kontrakt wsi Lanken” na trzy lata. Wieś miała płacić co roku sto czterdzieści złotych w dwóch ratach. Razem z Koczałą wozić drewno i słód do browaru w Hamrze, a żyto do Gdańska. Zamek darował jej na ten czas „gęsi kury jayka”. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![„Kontrakt wsi Lanken”](assets/kontrakt1696.webp)
+
+Umowa z zamkiem w Człuchowie na trzy lata. Druk z 1935 roku. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Wydawca dokumentu ostrzegał, że to może być tylko szkic. Czy umowę podpisano, nie wiadomo. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+## 1772–1871 · Sześć zagród i trzy godziny
+
+### Przy pasku na mapie
+
+W 1789 roku wieś miała czternaście [dymów](https://adamzorib.github.io/czarne/slownik.html#dym). [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) Na mapie z około 1800 roku stoi w dwóch rzędach nad jeziorem. Granica Pomorza przechodzi tuż obok. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg) W 1822 roku podano 137 mieszkańców i czterech w królewskim młynie. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=70)
+
+![Ostatnia wieś przed Pomorzem](assets/mapa17961802.webp)
+
+Mapa Schroettera. Kolorowy pas to granica. Zaraz za nią leżą wsie Reinfeld i Heinrichsdorf. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg)
+
+### Sześć zagród
+
+W 1840 roku ogień zabrał domy sześciu rodzinom. W urzędowym wykazie są Lorenz, Johann i Peter Lietz, Mathias i Johann Kanthak oraz wdowa Kanthak. Każdy stracił dom, stodołę i stajnię. Razem dostali 370 talarów odszkodowania. Najmniej, trzydzieści, dostał Johann Lietz, a wdowa czterdzieści pięć. [21](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=163) Czy to był jeden pożar, wykaz nie mówi. Najpewniej tak.
+
+![Sześciu pogorzelców](assets/pozar1840.webp)
+
+Urzędowy wykaz pożarów. Przy Łękini trzech Lietzów i troje Kanthaków. [21](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=163)
+
+### Młyn i piła
+
+15 czerwca 1844 roku C. Schulze ogłosił, że chce sprzedać młyn. Był nowo zbudowany i miał dwie pary kamieni. [22](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=389) Rok później młyn miał już Reseg. Chciał postawić obok tartak. Kto był przeciw, miał cztery tygodnie na sprzeciw. [24](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=786)
+
+![Młyn na sprzedaż](assets/mlyn1844.webp)
+
+Ogłoszenie C. Schulzego z 15 czerwca. [22](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=389)
+
+### Trzy godziny
+
+W czerwcu 1845 roku posadę nauczyciela dostał na stałe Martin Tandetzki. [23](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=544) Potem, gdy wprowadzano ordynację szkolną, nauczycielowi w Łękini przyznano dopłatę do pensji. Miała ją płacić wieś. Wieś odmówiła. Nie pomogły namowy ani przymus. W 1849 roku [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) poprosił o wojsko. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Czy chodziło jeszcze o Tandetzkiego, gazeta nie podała.
+
+Żołnierze nie chcieli użyć broni bez ostatecznej potrzeby. Z trudem złapali jednego z przywódców, Johanna Cziczewskiego. Wtedy dwaj inni uciekli, a ludzie powoli się rozeszli. Trwało to około trzech godzin. Potem zaczęto ściągać pieniądze i zaraz skończono, bo wszyscy dłużnicy przybiegli zapłacić sami. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
+
+![Trzy godziny](assets/nauczyciel1849.webp)
+
+Relacja z Łękini w berlińskiej gazecie, 29 września. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
+
+Zatrzymano sześć osób. Niektóre podejrzewano też o wcześniejsze próby rabunku. Znamy tylko tę jedną relację, a pisał ją ktoś przychylny władzy. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Co było dalej z zatrzymanymi, nie wiemy.
+
+Spis z 1871 roku podaje, kto umiał czytać i pisać. Wśród mieszkańców, którzy skończyli dziesięć lat, umiało 215, a 64 nie. [31](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+### Łąki i pięć groszy
+
+W grudniu 1849 roku pruski sejm miał na liście prośbę z okolicy. Wysłali ją chałupnicy i komornicy z Łękini, Brzezia, Koczały i Hamru. Chcieli, żeby łąki oddawano temu, kto da najwięcej. [27](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598) Czyje to były łąki, druk nie podaje. Odpowiedzi nie znaleźliśmy.
+
+W 1854 roku zbierano pieniądze dla pogorzelców z Sępólna. Koczała dała ponad talar. Łękinia pięć groszy i pięć fenigów, najmniej na całej liście. [29](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293) Rok później za 440 talarów nawodniono tu trzydzieści osiem mórg łąk. [4](https://www.digitale-sammlungen.de/de/view/bsb11523031?page=870)
+
+## 1871–1918 · Siedemdziesięciu czterech w drodze
+
+### „Nie wie, co ma robić”
+
+Johann Berndt miał młyn za wsią. W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
+
+Wieczorem 3 listopada Berndt powiedział proboszczowi, że każdy musi głosować według własnego przekonania. Rano Larz rozmawiał z nim znowu. Potem młynarz przyznał się Lietzowi, elektorowi z Łękini: „nie wie, co ma robić”. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
+
+![„Er wisse nicht, was er thun solle”](assets/elektor1873.webp)
+
+Protest wyborczy w druku sejmowym. O młynarzu Berndcie i dwustu talarach. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
+
+Kiedy wybierano landrata, wstrzymał się od głosu. W drugim głosowaniu poparł von Kobielinskiego. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99) Śledztwo potwierdziło obietnice częściowo. Landrat dostał tymczasem inny urząd i sprawę zamknięto. [33](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739)
+
+### Guziki z orzecha
+
+W lipcu 1879 roku pismo satyryczne „Kladderadatsch” wydrukowało wśród reklam list gończy. Sąd w Stassfurcie szukał robotnika Alberta Kanthaka, urodzonego w Łękini w 1854 roku. Podejrzewał go o zabójstwo albo śmiertelne pobicie. Kanthak uciekł. Miał kręcone włosy, bardzo słaby wąs i granatowy surdut z guzikami z orzecha słoniowego. [35](https://www.digitale-sammlungen.de/de/view/bsb11381288?page=474) Co było dalej, nie wiemy. Więcej takich opisów jest na stronie [Rysopisy](https://adamzorib.github.io/czarne/rysopisy.html).
+
+![Guziki z orzecha](assets/listgonczy1879.webp)
+
+List gończy za Albertem Kanthakiem, wydrukowany w piśmie satyrycznym. [35](https://www.digitale-sammlungen.de/de/view/bsb11381288?page=474)
+
+### Pierwsze miejsce
+
+Karl Kaerger badał, kto jeździ co roku na roboty do Saksonii. W jego tabeli dla powiatu człuchowskiego Łękinia stoi na pierwszym miejscu. Z 451 mieszkańców wyjeżdżało siedemdziesięciu czterech. Dochód z hektara tutejszej roli wyceniono w tej tabeli na mniej niż dwie marki. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Słabą ziemią tłumaczono później, dlaczego tylu ludzi szukało tu pracy poza wsią. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
+
+![Pierwszy wiersz](assets/dosaksonii1890.webp)
+
+Gminy ułożone według tego, jaka część mieszkańców jeździła na roboty. Łękinia: 451 mieszkańców, 74 wyjeżdżających. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+Niektórzy wyjeżdżali na dobre. Johann Peter Bork, syn gospodarza, opuścił kraj i nie uprzedził wojska. Sąd wezwał go na luty 1886 roku. [37](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1640)
+
+### Las wraca
+
+Część ziemi przeszła do lasów państwowych. W latach 1894–1896 odłączono od gminy trzy działki i przyłączono je do nadleśnictw. Należały do kupca Lefevre, Johanna Josepha Kanthacka i młynarza Kauna. Razem miały prawie 189 hektarów. [40](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=792) [43](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=409) [44](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=508) W 1895 roku wieś miała 519 mieszkańców. Więcej nie naliczono nigdy. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+### Wóz w jednego konia
+
+Erdmann Splett jeździł po wsiach wozem w jednego konia. Sprzedawał kaszę, gont na dachy, kosze i zboże. Zginął mu patent, czyli zezwolenie na handel. W maju 1897 roku urząd ogłosił, że papier jest nieważny. Kosztował 24 marki na rok. [45](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
+
+![Zgubiony patent](assets/patent1897.webp)
+
+Urząd unieważnia zezwolenie Erdmanna Spletta na handel z wozu. [45](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
+
+### Przystanek
+
+Z północnego wschodu powiatu do najbliższej stacji było trzydzieści kilometrów i więcej. Tym rząd uzasadniał budowę kolei przez Koczałę. [46](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) W listopadzie 1901 roku szukano firmy, która wykopie studnie na nowych stacjach, także w Łękini. [47](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) W 1905 roku dworzec liczono już jako osobną osadę. Stał tam jeden dom i mieszkało siedem osób. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+
+## 1918–1945 · Dom przy torach
+
+### Piorun
+
+W czerwcu 1926 roku piorun uderzył w dom kolejarza Kanthaka przy stacji. W łóżku leżała jego córka. Miała około szesnastu lat i właśnie wychodziła z ciężkiej choroby. Zginęła. [50](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
+
+Wiadomość wydrukowały dwie gazety w Monachium. [50](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256) [51](https://www.digitale-sammlungen.de/de/view/bsb00133663?page=533) Imienia dziewczyny nie podały.
+
+![„Zabita w łóżku przez piorun”](assets/piorun1926.webp)
+
+Gazeta z Monachium, 23 czerwca. [50](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
+
+### Szkoła dla wszystkich
+
+W 1927 roku do szkoły chodziło siedemdziesiąt jeden dzieci katolickich i siedmioro ewangelickich. Uczyły się razem, w trzech klasach. Nauczycieli było dwóch, po jednym z każdego wyznania. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+
+![Domy, jezioro, tory](assets/mapa1935.webp)
+
+Północna część wsi. Przy lewej krawędzi przystanek, zaznaczony literami „Hp.”. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+
+### Na sezon
+
+Wieś ciągnęła się wzdłuż jednej drogi. Między nią a Koczałą było boisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) W 1939 roku działały pięćdziesiąt trzy gospodarstwa. Wiele dziewcząt jeździło na sezon do fabryki konserw, a chłopcy do cegielni, czasem aż do Meklemburgii. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
+
+O latach 1933–1945 nie znaleźliśmy nic poza liczbą mieszkańców. Nie wiemy też, kiedy dokładnie wszedł tu front.
+
+## Od 1945 · Radar, myśliwce, pieczarki
+
+### Trzy nazwy
+
+Nowi mieszkańcy dostali wieś z nową nazwą. Urzędowy spis z kwietnia 1947 roku podał Łękinia. We wrześniu ktoś zapisał jeszcze Łękinie albo Łąki. Została Łękinia. [54](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) [56](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu mieszkały tu czterdzieści dwie rodziny polskie i dwadzieścia pięć ukraińskich, przesiedlonych w akcji „Wisła”. [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+W 1972 roku stały tu jeszcze domy z bali, z dużą izbą paradną i alkową dla starych rodziców. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71980)
+
+### Pułk w wagonach
+
+Pod koniec 1956 roku w Łękini była kompania radarowa. Śledziła niebo nad Pomorzem. [57](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b) W polu między wsią a Pieniężnicą leżało zapasowe lotnisko z betonowym pasem długości dwóch kilometrów. Amerykański wywiad oglądał je na zdjęciach. Zanotował, że nadaje się do użytku, a samolotów nie widać. [58](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5)
+
+Na przełomie kwietnia i maja 1969 roku przyjechał tu cały pułk myśliwski z Redzikowa koło Słupska. Tam remontowano i przedłużano pas. W pięć dni zapakowano pułk do wagonów i przewieziono koleją. Do domu wrócił w październiku. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857)
+
+### Odporne świnie
+
+W marcu 2001 roku mieszkańcy spotkali się z wójtem. Były dwa tematy: wielka chlewnia i ośrodek dla uzależnionych w dawnych koszarach. Część ludzi bała się, że do ośrodka przyjadą zakażeni HIV, i wolała już świnie. Są odporne na AIDS, komentowano na sali. Chlewni też się bano, bo oznaczała zapach i ciężarówki. Kiedy takie przejeżdżają, mówił jeden z mężczyzn, „grzejniki aż podskakują”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
+
+Wójt był przeciw ośrodkowi, ale po dwóch tygodniach zmienił zdanie. Dziesięciu z dwunastu obecnych radnych zagłosowało za zmianą planu, która na to pozwalała. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) Pierwsi pacjenci przyjechali 4 marca 2002 roku. Jesienią trzydziestu ochotników z Ameryki przez tydzień robiło z żołnierskich sal małe pokoje. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Dziesięć lat później ośrodek działał nadal. [6](https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_16%E2%80%93ty_Zjazd_Absolwent%C3%B3w_Teen_Challenge.JPG)
+
+### Pieczarki startują
+
+Na opuszczonym lotnisku odbarwiano olej opałowy i sprzedawano go jako paliwo do samochodów. W 2005 roku stanęło za to przed sądem jedenaście osób. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) Wyroku nie sprawdziliśmy.
+
+Potem przyszły grzyby. W hangarach po myśliwcach rosły pieczarki, które trafiały do Holandii i Belgii. „Pieczarki startują z lotniska”, napisała gazeta w 2007 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Najpewniej prowadziła je spółka Pomeranian Mushrooms z Pieniężnicy. Upadła, a w styczniu 2020 roku ogłoszono plan ostatniego podziału jej majątku. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
+
+### Plaża i bociany
+
+Wiosną 2009 roku mieszkańcy oczyścili dwieście metrów brzegu jeziora. Pięć tysięcy złotych dał Poldanor, ta sama firma, która planowała chlewnię. Reszta to była ich praca. Zrobili zjazd do plaży, postawili stoły i na koniec zapalili ognisko. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) Rok później, w czerwcu, przeszła nawałnica. Zerwała część dachu i strąciła gniazdo bocianów. Dwa młode zginęły, a matka była ranna. Jedną stodołę trzeba było rozebrać. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+
+### Jakby była niedziela
+
+W tym samym czerwcu skończono obwodnicę. Budowano ją od kwietnia. Droga dla ciężarówek omija wieś od zachodu. „Przez te ciężarówki pękały nam domy”, mówiła członkini rady sołeckiej. Wszyscy dziwili się, że tak mała miejscowość ma własną obwodnicę. Rowerzystów tiry „zdmuchiwały z drogi”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+
+Po otwarciu w dni robocze zrobiło się cicho. Żartowano, że jest tak, „jakby była niedziela”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) W 2021 roku mieszkało tu 229 osób. [1](https://www.polskawliczbach.pl/wies_Lekinia)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**16 XI 1354** — Wielki mistrz nadaje szesnaście łanów na „chorej” roli. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**2 XI 1598** — Dwaj sołtysi kupują sołectwo w nowej wsi. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1617** — Wzmianka o kościele. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+
+**28 X 1620** — Bór można zamienić w pole, miód trzeba płacić dalej. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**5 IX 1635** — Młynarz z Hamru ma mleć wsi za pół miarki. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1664** — Zostało dwóch gospodarzy z dwunastu. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**16 VII 1696** — Umowa z zamkiem na trzy lata. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1789** — Czternaście dymów. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262)
+
+**1840** — Sześć spalonych zagród. [21](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=163)
+
+**15 VI 1844** — Młyn na sprzedaż. [22](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=389)
+
+**19 VI 1845** — Martin Tandetzki zostaje nauczycielem na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=544)
+
+**29 IX 1849** — Gazeta opisuje wejście wojska do wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
+
+**19 XII 1849** — Prośba o łąki w pruskim sejmie. [27](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598)
+
+**1854** — Pięć groszy dla Sępólna. [29](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293)
+
+**XI 1873** — Młynarz Berndt głosuje w wyborach posła. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
+
+**11 VII 1879** — List gończy za Albertem Kanthakiem. [35](https://www.digitale-sammlungen.de/de/view/bsb11381288?page=474)
+
+**1890** — Łękinia pierwsza w tabeli wyjazdów do Saksonii. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+**1895** — 519 mieszkańców, najwięcej w dziejach. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+**15 V 1897** — Urząd unieważnia patent Erdmanna Spletta. [45](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
+
+**XI 1901** — Przetarg na studnie na stacjach nowej kolei, także w Łękini. [47](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894)
+
+**VI 1926** — Piorun zabija córkę kolejarza. [50](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
+
+**1 V 1927** — Wspólna szkoła, 78 dzieci. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+
+**14 IX 1947** — 42 rodziny polskie i 25 ukraińskich. [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**1956** — Kompania radarowa we wsi. [57](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b)
+
+**1969** — Pułk z Redzikowa na zapasowym lotnisku. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857)
+
+**1991** — Ostatnie pociągi. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+
+**III 2001** — Zebranie o chlewni i ośrodku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
+
+**4 III 2002** — Pierwsi pacjenci ośrodka. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+**2007** — Pieczarki w hangarach po myśliwcach. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+
+**V 2009** — Mieszkańcy kończą porządki nad jeziorem. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354)
+
+**11 VI 2010** — Nawałnica. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+
+**VI 2010** — Obwodnica gotowa. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Łękini?
+
+*Mieszkańcy wsi według kolejnych spisów*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1822 | 141 | 137 we wsi i 4 w młynie, rok druku. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=70) |
+| 1846 | 221 | Rok druku. [25](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=998) |
+| 1864 | 389 | 379 we wsi i 10 w młynie. [30](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) |
+| 1867 | 364 | [31](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 378 | 304 katolików, 74 ewangelików. [31](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1885 | 451 | [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1890 | 477 | [39](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1895 | 519 | Najwięcej w dziejach wsi. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 479 | [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 483 | 363 katolików, 120 ewangelików. [49](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 400 | [53](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 422 | [53](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 374 | [53](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 216 | 72 gospodarstwa domowe. [1](https://www.polskawliczbach.pl/wies_Lekinia) |
+| 2021 | 229 | [1](https://www.polskawliczbach.pl/wies_Lekinia) |
+
+### Imiona i nazwiska
+
+**Klaus Prus** — dostał szesnaście łanów w 1354 roku
+
+**Winrich von Kniprode** — wielki mistrz krzyżacki
+
+**Martin Koneffke i Andres Kumißke** — sołtysi, 1598 rok
+
+**Martin Kanthak** — płacił miodem z pola, 1620 rok
+
+**Jan Weiher** — wojewoda chełmiński
+
+**Melchior Weiher** — wojewoda chełmiński
+
+**Lorenz, Johann i Peter Lietz** — pogorzelcy, 1840 rok
+
+**Mathias i Johann Kanthak, wdowa Kanthak** — pogorzelcy, 1840 rok
+
+**C. Schulze** — sprzedawał młyn, 1844 rok
+
+**Reseg** — młynarz, chciał postawić tartak
+
+**Martin Tandetzki** — nauczyciel, 1845 rok
+
+**Johann Cziczewski** — zatrzymany w 1849 roku
+
+**Johann Berndt** — młynarz i elektor, 1873 rok
+
+**Lietz** — elektor z Łękini, 1873 rok
+
+**Albert Kanthak** — robotnik, poszukiwany w 1879 roku
+
+**Johann Peter Bork** — wyemigrował przed 1886 rokiem
+
+**Johann Joseph Kanthack** — jego pole przejęło państwo, 1896 rok
+
+**Carl Kaun** — młynarz, 1895 rok
+
+**Erdmann Splett** — handlarz obwoźny
+
+**Kanthak** — kolejarz, i jego córka, 1926 rok
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj zestawu *Lanken, Kreis Schlochau*. Uważaj na dwie inne wsie. *Lanken, Kreis Flatow* to Łąkie koło Złotowa. *Adlig Lonken*, pisane też Lanken, to Łąkie koło Lipnicy. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) [39](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) Młyn zapisywano osobno jako *Lankner Mühle*. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=70) [30](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up)
+
+Od 1874 roku urząd stanu cywilnego był w Koczale (*Flötenstein*). [34](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Tam też była parafia katolicka. Ewangelicy jeszcze w 1885 roku należeli do Świeszyna (*Schwessin*) na Pomorzu. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później mieli już parafię w Koczale. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Sprawami sądowymi zajmował się Biały Bór (*Baldenburg*). [28](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [72](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie przystanku, szkoły albo młyna. Wspomnienia o żołnierzach z koszar i samolotach z 1969 roku. Relację o tym, jak skończyła się tu wojna.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Łękinią. Możesz przełączać polskie i niemieckie podpisy.
+
+### Łękinia (Lanken)
+
+Zagrody stoją wzdłuż jednej drogi, jezioro leży za nimi. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+
+### Przystanek (Haltepunkt Lanken)
+
+W 1905 roku był tu jeden dom z siedmioma mieszkańcami. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+
+### Młyn (Lankener Mühle)
+
+Pracowali tu Schulze, Reseg, Berndt i Kaun. Wodę prowadził z jeziora osobny kanał. [22](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=389) [24](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=786) [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99) [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+
+### Koczała (Flötenstein)
+
+Tu była parafia i urząd stanu cywilnego. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [34](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404)
+
+### Hamer (Hammer)
+
+W 1635 roku tutejszy młynarz miał mleć ludziom z Łękini za pół miarki. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Pieniężnica (Penkuhl)
+
+Między nią a Łękinią było po wojnie zapasowe lotnisko. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
+
+### Przeradz (Heinrichsdorf)
+
+Już Pomorze. Od 1968 roku prowadzi stąd do Łękini droga numer 391. [60](https://polona.pl/preview/da11fc27-1fb9-4667-9e4d-a52f17b826e7)
+
+### Słosinko (Reinfeld-Hammer)
+
+Następna stacja w stronę Miastka, za dawną granicą. [18](https://www.digitale-sammlungen.de/de/view/bsb10000742?page=23) [46](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135)
+
+**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Starzno](https://adamzorib.github.io/starzno/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer od torów do jeziora
+
+Mapa złożona z dwóch arkuszy, z 1935 i 1934 roku. Zaczynamy przy dawnym przystanku i idziemy przez wieś na południe.
+
+### Przystanek (Hp.)
+
+Litery „Hp.” to skrót od Haltepunkt. Przy stacji stał dom kolejarza Kanthaka, w który uderzył piorun. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [50](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
+
+### Wejście do wsi (Wegkreuz)
+
+Tu droga od torów dochodzi do pierwszych zagród. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg)
+
+### Długa ulica (Dorfstraße)
+
+Większość zagród stoi po stronie pól. W 1840 roku spłonęło we wsi sześć gospodarstw. Gdzie dokładnie, nie wiemy. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) [21](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=163)
+
+### Jezioro (Dorfsee)
+
+Dawniej Lankyn, dziś Łękińskie. W 1354 roku mógł tu łowić jeden człowiek. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [5](https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_jezioro_%C5%81%C4%99ki%C5%84skie.JPG)
+
+### Początek kanału (Mühlenkanal)
+
+Stąd woda płynęła do młyna. [9](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg)
+
+## Lanken im Kreis Schlochau
+
+Łękinia, bis 1945 Lanken, liegt drei Kilometer westlich von Flötenstein (Koczała). Am 16. November 1354 verlieh Hochmeister Winrich von Kniprode dem „getruwen Claws Prusen“ und seinen Brudersöhnen sechzehn Hufen. Weil „der ackir do-selbins cranck ist“, genügte ein Scheffel Hafer von der Hufe. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1598 wurde das Dorf neu angelegt, die Schulzen Martin Koneffke und Andres Kumißke zahlten zweihundert Taler. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) 1620 durfte Martin Kanthak eine Bienenheide roden, den Honigzins musste er weiter vom Acker zahlen. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Im Jahr 1849 rückte Militär ein, weil die Gemeinde dem Lehrer den Zuschuss verweigerte. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) 1890 stand Lanken im Kreis an erster Stelle bei den Sachsengängern: 74 von 451 Einwohnern. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Im Juni 1926 erschlug der Blitz die etwa sechzehnjährige Tochter des Eisenbahners Kanthak. [50](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
+
+Einwohner: 378 im Jahr 1871, 519 im Jahr 1895, 374 im Jahr 1939. [31](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [53](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+Zur Familienforschung: Standesamt und katholische Pfarrei Flötenstein, evangelische Pfarrei 1885 Schwessin, 1895 schon Flötenstein, Amtsgericht Baldenburg. [34](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [53](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Über die Jahre 1933 bis 1945 wissen wir fast nichts. Berichte sind willkommen.
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Łękinia w liczbach](https://www.polskawliczbach.pl/wies_Lekinia) · PL  
+   Spis z 2021 r.: 229 osób, 112 kobiet i 117 mężczyzn; w 2002 r. 216 osób i 72 gospodarstwa; od 1998 r. spadek o 9,8 procent. — Opracowanie wtórne · odczyt XII 2026
+
+2. [Flötenstein, strona o gminach powiatu Schlochau, za książką M. Vollacka i H. Lemkego (1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein) · DE  
+   Osobny akapit „Lanken”: ulicówka, dawniej jednostronna, gospodarstwa w 1939 r., praca sezonowa, najazd z 1411 r., przysiółki. — Opracowanie wtórne · odczyt XII 2026
+
+3. [W. Maas, Zur Siedlungskunde Westpreußens 1466–1772, 1958](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=96) · DE  
+   S. 13 i 88 (obrazy 21 i 96), nr 656: przywilej z 1354 r., założenie na nowo w 1598 r., karczmarz Martin Hinz w 1620 r., sołtys Adam Kanthak w 1732 r. — Tekst rozpoznany maszynowo · XII 2026
+
+4. [Słownik geograficzny Królestwa Polskiego, t. 1, 1880, s. 866 (powiat człuchowski)](https://www.digitale-sammlungen.de/de/view/bsb11523031?page=870) · PL  
+   Jezioro Łąkie (Lanken See) przy wsi Łąkie; w 1855 r. nawodniono tam 38 mórg za 440 talarów; młyn wodny. — Tekst rozpoznany maszynowo · XII 2026
+
+5. [Łękinia, Jezioro Łękińskie, fot. Adam-dalekie-pole, 5 VII 2012, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_jezioro_%C5%81%C4%99ki%C5%84skie.JPG) · PL  
+   Brzeg jeziora przy wsi, licencja CC BY-SA 3.0. — Odczyt ze skanu · XII 2026
+
+6. [Łękinia, 16. Zjazd Absolwentów Teen Challenge, fot. Adam-dalekie-pole, 5 VII 2012, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_16%E2%80%93ty_Zjazd_Absolwent%C3%B3w_Teen_Challenge.JPG) · PL  
+   Opis: w Łękini działa chrześcijański ośrodek dla osób uzależnionych. Na zdjęciu mogą być rozpoznawalne osoby. Licencja CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
+
+7. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz VIII, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg) · MAPA  
+   Lanken jako dwa rzędy zabudowy nad jeziorem, na zachód od Flötenstein, przy granicy z Pomorzem. Egzemplarz z kolekcji Davida Rumseya. — Odczyt ze skanu · XII 2026
+
+8. [Meßtischblatt 2068 (dawniej 699) Flötenstein, 1∶25 000, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) · MAPA  
+   Pomiar 1929/30. Północna, większa część wsi przy dolnym brzegu arkusza, Dorfsee (152,5 m), przystanek („Hp.”) pół kilometra za wsią, boisko („Sportpl.”). — Odczyt ze skanu · XII 2026
+
+9. [Meßtischblatt 2168 (dawniej 785) Bölzig, 1∶25 000, 1934](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2168_(785)_Boelzig_1934_IfL.jpg) · MAPA  
+   Pomiar 1929. Południowy brzeg Dorfsee, Mühlenkanal, Bärsee, „Lanken-M.” (młyn), zagroda robotników leśnych, Herrenwerder. — Odczyt ze skanu · XII 2026
+
+10. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 48](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 63 (obraz 85): wielki mistrz Winrich von Kniprode nadaje Clausowi Prusen i sześciu bratankom szesnaście łanów „zcu Lankyn”, Schlochau, 16 XI 1354. — Odczyt ze skanu · XII 2026
+
+11. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 37](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 50–51 (obrazy 72–73): starosta Stanisław Latalski sprzedaje sołectwo „im Newen Dorffe Lancken” Martinowi Koneffke i Andresowi Kumißke, Schlochau, 2 XI 1598. — Odczyt ze skanu · XII 2026
+
+12. [E. Bahr, opracowanie o dawnej administracji i sieci kościelnej okolic Człuchowa, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) · DE  
+   S. 99–100 i 157–158: Lanken punktem granicznym starostwa, wieś w lustracji z 1624 r., kościół w dekanacie hamersztyńskim w 1617 r., parafia Flötenstein w 1633 r. — Tekst rozpoznany maszynowo · XII 2026
+
+13. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 60](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 78–79 (obrazy 100–101): Jan Weiher daje młynarzowi Orbanowi Graßchenowi i Martinowi Kanthakowi z Lanken pół boru, Schlochau, 28 X 1620. — Odczyt ze skanu · XII 2026
+
+14. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 74](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 95 (obraz 117): Zygmunt III potwierdza młynarzowi Urbanowi Graße i Martinowi Kanthakowi z Lanken połowę boru sąpolskiego, Warszawa, 17 IX 1629. — Odczyt ze skanu · XII 2026
+
+15. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 81](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 102 (obraz 124): Melchior Weiher daje Nicolaußowi Hinzenowi młyn w Hamrze; mielą tam poddani z Lancken, Pennckohl i Eichfewer. 5 IX 1635. — Odczyt ze skanu · XII 2026
+
+16. [Lustracja województw Prus Królewskich 1664, starostwo człuchowskie, wyd. J. Paczkowski, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 167 (obraz 185): „Wieś Łankien”, dwóch gburów zamiast dwunastu, spalone prawa sołtysów, dwie puste karczmy. — Odczyt ze skanu · XII 2026
+
+17. [P. Panske, Documenta Capitaneatus Slochoviensis, Fontes TNT 28, Toruń 1935, nr 142](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   S. 161 (obraz 183): „Kontrakt wsi Lanken” na trzy lata, Człuchów, 16 VII 1696. — Odczyt ze skanu · XII 2026
+
+18. [L. W. Brüggemann, Ausführliche Beschreibung… Vor- und Hinter-Pommern, 1784](https://www.digitale-sammlungen.de/de/view/bsb10000742?page=23) · DE  
+   Przebieg granicy pomorskiej: Reinfeld graniczy z Darsen, Flötenstein i Lanken, Heinrichsdorf z Darsen, Grabow i Lanken. — Tekst rozpoznany maszynowo · XII 2026
+
+19. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) · DE  
+   S. 114 wykazu (obraz 262): „Lanken”, wieś królewska, 14 dymów, amt Hammerstein; wiersz wyżej szlacheckie Lanken albo Lonke (Łąkie). — Odczyt ze skanu · XII 2026
+
+20. [[L. Krug,] A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 3, 1822](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=70) · DE  
+   S. 68 (obraz 70), nr 598: Lanken, wieś królewska, amt Baldenburg, 137 dusz; nr 599: królewski młyn, 4 dusze. — Odczyt ze skanu · XII 2026
+
+21. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1841](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=163) · DE  
+   S. 79 (obraz 163): wykaz pożarów z 1840 r., sześciu pogorzelców z Lanken: trzech Lietzów i troje Kanthaków. — Odczyt ze skanu · XII 2026
+
+22. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1844, ogłoszenie nr 878](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=389) · DE  
+   S. 237 (obraz 389): C. Schulze chce sprzedać nowo zbudowany młyn w Lanken, 15 VI 1844. — Odczyt ze skanu · XII 2026
+
+23. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1845, s. 234](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=544) · DE  
+   Wykaz mianowanych nauczycieli, nr 21: Martin Tandetzki, Lanken, amt Baldenburg, 19 VI 1845, na stałe, katolik. — Odczyt ze skanu · XII 2026
+
+24. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1845, dodatek ogłoszeniowy, s. 453](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=786) · DE  
+   Ogłoszenie landrata z 20 XI 1845: młynarz Reseg z młyna Lankner Mühle chce obok młyna zbożowego postawić tartak. — Odczyt ze skanu · XII 2026
+
+25. [Niemiecki leksykon geograficzny, 1846, s. 956](https://www.digitale-sammlungen.de/de/view/bsb11121974?page=998) · DE  
+   Lanken, Kr. Schlochau: wieś z młynem, 36 domów i 221 mieszkańców; osobno Lanken w powiecie Flatow i cztery inne. — Odczyt ze skanu · XII 2026
+
+26. [Königlich privilegirte Berlinische Zeitung (Vossische Zeitung), 29 IX 1849](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) · DE  
+   Obraz 1831, lewa kolumna: gmina szkolna w Lanken odmawia nauczycielowi dopłaty, wojsko, sześć osób aresztowanych. — Odczyt ze skanu · XII 2026
+
+27. [Verhandlungen der Zweiten Kammer, 19 XII 1849, wykaz petycji, s. 1784](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598) · DE  
+   Nr 1664: chałupnicy i komornicy z Lanken, Eickfier, Flötenstein i Hammer, „Gesuch um Ueberlassung von Wiesen gegen Meistgebot”. — Odczyt ze skanu · XII 2026
+
+28. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1850](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17) · DE  
+   Lanken w okręgu sądu w Baldenburgu. — Tekst rozpoznany maszynowo · XII 2026
+
+29. [Amtsblatt der Königlichen Regierung zu Marienwerder nr 32, 9 VIII 1854, s. 245–247](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293) · DE  
+   Składki dla pogorzelców miasta Zempelburg (Sępólno), poz. 61: wieś Lanken, 5 srebrnych groszy i 5 fenigów. — Odczyt ze skanu · XII 2026
+
+30. [[A.] Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up) · DE  
+   S. 136–137 (n219–n220), nr 176 i 177: Lanken i Lanknermühl, stan z 1864 r.: obszar, domy, wyznania, parafie, szkoła, podatki. — Odczyt ze skanu · XII 2026
+
+31. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485 (obraz 498), nr 52: 47 domów, 378 osób, w 1867 r. 364. — Odczyt ze skanu · XII 2026
+
+32. [Stenographische Berichte… des Preußischen Abgeordnetenhauses, 1873/74, druk nr 220](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99) · DE  
+   S. 1277 (obraz 99): młynarz Johann Berndt z Lankner Mühle, obietnica dwustu talarów za grad, elektor Lietz z Lanken. — Odczyt ze skanu · XII 2026
+
+33. [Stenographische Berichte… des Preußischen Abgeordnetenhauses, 1875](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739) · DE  
+   Wynik śledztwa: obietnice częściowo potwierdzone, sprawa zamknięta, bo landrat von Oven odszedł do Hanoweru; trzej elektorzy z Lanken. — Tekst rozpoznany maszynowo · XII 2026
+
+34. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) · DE  
+   Urząd stanu cywilnego Flötenstein obejmuje gminę Lanken. — Tekst rozpoznany maszynowo · XII 2026
+
+35. [Kladderadatsch, dodatek ogłoszeniowy, VII 1879](https://www.digitale-sammlungen.de/de/view/bsb11381288?page=474) · DE  
+   Obraz 474: list gończy z 11 VII 1879 za Albertem Kanthakiem, ur. 26 XI 1854 w Lanken. — Odczyt ze skanu · XII 2026
+
+36. [Gemeindelexikon für das Königreich Preußen, spis z 1 XII 1885, Westpreußen, 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   Obrazy 174–175, nr 47: 2326 ha, 54 domy, 451 osób; parafia ewangelicka Schwessin, katolicka Flötenstein. — Odczyt ze skanu · XII 2026
+
+37. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1885, dodatek ogłoszeniowy, s. 1172](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1640) · DE  
+   Nr 107: Johann Peter Bork, syn gospodarza, ur. 12 III 1859 w Lanken, oskarżony o wyjazd z kraju bez zawiadomienia władzy wojskowej; rozprawa 10 II 1886. — Odczyt ze skanu · XII 2026
+
+38. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263 (obraz 275), tabela XVI: Lanken na pierwszym miejscu w powiecie, 74 wyjeżdżających na 451 mieszkańców, 17,0 procent. — Odczyt ze skanu · XII 2026
+
+39. [S. Ramułt, Statystyka ludności kaszubskiej, Kraków 1899](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   S. 179 (obraz 381), nr 85: „Łąki (k. Łǫći, n. Lanken), wieś”, 359 katolików i 118 ewangelików, razem 477, spis z 1890 r.; niżej nr 86 Łąkie (Lonken). — Odczyt ze skanu · XII 2026
+
+40. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1894](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=792) · DE  
+   Działka kupca Lefevre z Białego Boru, 144,775 ha, odłączona od gminy Lanken i dołączona do lasów państwowych. — Tekst rozpoznany maszynowo · XII 2026
+
+41. [Der Gesellige (Grudziądz) nr 296, XII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) · DE  
+   Młynarz Carl Kaun z Lankener Mühle szuka zagubionego listu hipotecznego z 1866 r. — Tekst rozpoznany maszynowo · XII 2026
+
+42. [Gemeindelexikon für das Königreich Preußen, spis z 2 XII 1895, Westpreußen, 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   Obrazy 174–175, nr 47: 2178,9 ha, 58 domów, 519 osób. — Odczyt ze skanu · XII 2026
+
+43. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1896](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=409) · DE  
+   Johann Joseph Kanthack: 17,806 ha z gminy Lanken do lasów nadleśnictwa Pflastermühl, 18 V 1896. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1896](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=508) · DE  
+   Dawna ziemia młynarza Karla Kauna, 25,9488 ha, z gminy Lanken do lasów państwowych, 20 VII 1896. — Tekst rozpoznany maszynowo · XII 2026
+
+45. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1897, s. 210](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228) · DE  
+   Nr 8, 15 V 1897: zaginął patent nr 661 handlarza Erdmanna Spletta z Lanken na handel obwoźny kaszą, gontem, koszami i zbożem z jednokonnym wozem. — Odczyt ze skanu · XII 2026
+
+46. [Stenographische Berichte… des Preußischen Abgeordnetenhauses, 1898, uzasadnienie linii Schlochau – Reinfeld](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) · DE  
+   Północno-wschodni powiat trzydzieści kilometrów i więcej od stacji; Lanken wśród miejscowości przy linii, 500 mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
+
+47. [Zentralblatt der Bauverwaltung, Anzeiger, 1901](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) · DE  
+   S. 1884: przetarg na studnie („Wirthschaftsbrunnen”) na stacjach budowanej linii Schlochau – Reinfeld, oferty do 15 XI 1901: „Loos II. Neuguth, Neubraa, Bölzig, Flötenstein, Lanken”. — Odczyt ze skanu · XII 2026
+
+48. [Gemeindelexikon für das Königreich Preußen, spis z 1 XII 1905, Westpreußen, 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+   S. 112–113, nr 48: 2088,9 ha, 64 domy, 479 osób; przysiółki Am Spitzenberg, Bahnhof, Donnersberg i Lankermühle. — Odczyt ze skanu · XII 2026
+
+49. [Gemeindelexikon für das Königreich Preußen, spis z 1 XII 1910, Westpreußen, 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+   S. 54, nr 48: 1930,3 ha, 61 domów, 483 osoby. — Odczyt ze skanu · XII 2026
+
+50. [AZ am Morgen (Allgemeine Zeitung, Monachium), 23 VI 1926](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256) · DE  
+   Obraz 1256: „Im Bett vom Blitz erschlagen. Tragödie einer Genesenden”. — Odczyt ze skanu · XII 2026
+
+51. [Münchner Neueste Nachrichten, 23 VI 1926](https://www.digitale-sammlungen.de/de/view/bsb00133663?page=533) · DE  
+   Ta sama wiadomość: piorun w domu kolejarza Kanthaka przy stacji Lanken. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Wykaz szkół powszechnych, Grenzmark Posen-Westpreußen, stan na 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) · DE  
+   S. 74, nr 236: szkoła wspólna dla wyznań, trzy klasy, 78 dzieci, dwóch nauczycieli. — Odczyt ze skanu · XII 2026
+
+53. [M. Rademacher, Deutsche Verwaltungsgeschichte, Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Nr 40 Lanken: 400 osób w 1925 r., 422 w 1933 r., 374 w 1939 r.; sąd Baldenburg, poczta Flötenstein. — Opracowanie wtórne · odczyt XII 2026
+
+54. [Szczeciński Dziennik Wojewódzki nr 7, 28 IV 1947](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+   S. 251 (obraz 13), wsie, nr 36: „Łękinia”, dopełniacz „-ni”, przymiotnik „łękiński”, dawniej „Lanken”. — Odczyt ze skanu · XII 2026
+
+55. [R. Drozd, artykuł o osadnictwie ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997, tabela 1](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 237 (obraz 241), stan na 14 IX 1947: „Łękinie (Łąki)”, 42 rodziny polskie i 25 ukraińskich. — Odczyt ze skanu · XII 2026
+
+56. [Szczeciński Dziennik Wojewódzki nr 13, 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   S. 182 (obraz 18): gmina Koczała, gromada nr 4 Łękinia, „wieś, Lanken”. — Odczyt ze skanu · XII 2026
+
+57. [A. Stachula, System obserwacyjno-meldunkowy i radiotechniczny na Pomorzu 1950–1980, Słupskie Studia Historyczne 9, 2001](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b) · PL  
+   S. 218 (obraz 220): pod koniec 1956 r. kompania 8. pułku radiotechnicznego w Łękini. — Odczyt ze skanu · XII 2026
+
+58. [CIA/NPIC, przegląd zdjęć lotnisk, NPIC/R-144/63, 1963 (po angielsku, odtajnione)](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5) · DE  
+   „Penkuhl Airfield”, 1,5 mili morskiej na wschód–północny wschód od Pieniężnicy, betonowy pas 6628 na 258 stóp, bez samolotów. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [Głos Pomorza, 31 VII 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857) · PL  
+   Wspomnienie: wiosną 1969 r. 28. Słupski Pułk Lotnictwa Myśliwskiego przewieziono koleją na lotnisko zapasowe w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie nr 2, 15 II 1968](https://polona.pl/preview/da11fc27-1fb9-4667-9e4d-a52f17b826e7) · PL  
+   Obraz 21: drogi lokalne nr 391 Przeradź – Łękinia i nr 392 Słosinko – Łękinia. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Głos Słupski nr 241, VIII–IX 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71980) · PL  
+   Domy zrębowe z izbą paradną i alkową dla starców, między innymi w Łękini. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [Dziennik Człuchowski nr 11, 16 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) · PL  
+   „Odporne świnie”: zebranie w Łękini o fermie i o ośrodku w dawnych koszarach. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [Dziennik Człuchowski nr 13, 30 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) · PL  
+   „Dziesięć razy »tak«”: radni zgadzają się na ośrodek w koszarach. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [Dziennik Człuchowski, 25 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
+   „Chrześcijański odwyk”: trzydziestu amerykańskich wolontariuszy remontuje ośrodek w Łękini. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Dziennik Człuchowski nr 8, 25 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) · PL  
+   „Na razie jest lotnisko”: spór o podatek za około trzysta hektarów lotniska między Pieniężnicą a Łękinią. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [Dziennik Człuchowski, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+   Wodociąg i kanalizacja Łękini, sieć telefoniczna, remont świetlicy; proces o barwienie paliwa na dawnym lotnisku. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Dziennik Człuchowski, 9 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
+   „Pieczarki startują z lotniska”: hale, eksport, uprawa w dawnych hangarach myśliwców. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [Dziennik Człuchowski, 15 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) · PL  
+   Mieszkańcy porządkują dwieście metrów brzegu jeziora. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [Dziennik Człuchowski, 18 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631) · PL  
+   Zerwany dach, rozebrana stodoła i strącone gniazdo bocianów w Łękini. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [Dziennik Człuchowski, 17 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
+   S. 9, cykl „Sołectwo pod lupą”: Łękinia, 197 zameldowanych, obwodnica, jezioro, lotnisko, kolej. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Głos Pomorza, I 2020, obwieszczenie sądu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594) · PL  
+   Końcowy podział masy upadłości Pomeranian Mushrooms sp. z o.o. w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Dokumenty z lat 1354–1696 znamy z wydań drukowanych, nie z oryginałów. Teksty niemieckie i łacińskie omówiono po polsku. Część wiadomości o latach międzywojennych podajemy za stroną, która streszcza książkę Manfreda Vollacka. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
