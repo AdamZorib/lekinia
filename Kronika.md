@@ -58,7 +58,7 @@ We wrześniu 1635 roku wojewoda Melchior Weiher umówił się z młynarzem z 
 
 ### Dwóch z dwunastu
 
-Po wojnie ze Szwedami przyjechali urzędnicy króla. „Nad pomorską granicą w gruntach piaszczystych leży”, zapisali. Przed wojną było tu dwunastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Zostało dwóch. Pracowali na pańskim, ale czynszu nie płacili. Sołtysom „prawa pogorzały”, czyli spaliły się dokumenty. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1664 roku, po wojnie ze Szwedami, przyjechali urzędnicy króla. „Nad pomorską granicą w gruntach piaszczystych leży”, zapisali. Przed wojną było tu dwunastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Zostało dwóch. Pracowali na pańskim, ale czynszu nie płacili. Sołtysom „prawa pogorzały”, czyli spaliły się dokumenty. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz jest gburow 2”](assets/lustracja1664.webp)
 
@@ -126,7 +126,7 @@ W 1854 roku zbierano pieniądze dla pogorzelców z Sępólna. Koczała dała 
 
 ### „Nie wie, co ma robić”
 
-Johann Berndt miał młyn za wsią. W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
+Johann Berndt miał młyn za wsią. W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz, urzędnik z Białego Boru, namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
 Wieczorem 3 listopada Berndt powiedział proboszczowi, że każdy musi głosować według własnego przekonania. Rano Larz rozmawiał z nim znowu. Potem młynarz przyznał się Lietzowi, elektorowi z Łękini: „nie wie, co ma robić”. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
@@ -146,7 +146,7 @@ List gończy za Albertem Kanthakiem, wydrukowany w piśmie satyrycznym. [35](ht
 
 ### Pierwsze miejsce
 
-Karl Kaerger badał, kto jeździ co roku na roboty do Saksonii. W jego tabeli dla powiatu człuchowskiego Łękinia stoi na pierwszym miejscu. Z 451 mieszkańców wyjeżdżało siedemdziesięciu czterech. Dochód z hektara tutejszej roli wyceniono w tej tabeli na mniej niż dwie marki. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Słabą ziemią tłumaczono później, dlaczego tylu ludzi szukało tu pracy poza wsią. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
+Karl Kaerger badał, kto jeździ co roku na roboty do Saksonii. W jego tabeli z 1890 roku dla powiatu człuchowskiego Łękinia stoi na pierwszym miejscu. Z 451 mieszkańców wyjeżdżało siedemdziesięciu czterech. Dochód z hektara tutejszej roli wyceniono w tej tabeli na mniej niż dwie marki. [38](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Słabą ziemią tłumaczono później, dlaczego tylu ludzi szukało tu pracy poza wsią. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
 ![Pierwszy wiersz](assets/dosaksonii1890.webp)
 
@@ -228,7 +228,7 @@ Wiosną 2009 roku mieszkańcy oczyścili dwieście metrów brzegu jeziora. Pię
 
 ### Jakby była niedziela
 
-W tym samym czerwcu skończono obwodnicę. Budowano ją od kwietnia. Droga dla ciężarówek omija wieś od zachodu. „Przez te ciężarówki pękały nam domy”, mówiła członkini rady sołeckiej. Wszyscy dziwili się, że tak mała miejscowość ma własną obwodnicę. Rowerzystów tiry „zdmuchiwały z drogi”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+W czerwcu 2010 roku skończono obwodnicę. Budowano ją od kwietnia. Droga dla ciężarówek omija wieś od zachodu. „Przez te ciężarówki pękały nam domy”, mówiła członkini rady sołeckiej. Wszyscy dziwili się, że tak mała miejscowość ma własną obwodnicę. Rowerzystów tiry „zdmuchiwały z drogi”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
 Po otwarciu w dni robocze zrobiło się cicho. Żartowano, że jest tak, „jakby była niedziela”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) W 2021 roku mieszkało tu 229 osób. [1](https://www.polskawliczbach.pl/wies_Lekinia)
 
