@@ -196,7 +196,7 @@ Północna część wsi. Przy lewej krawędzi przystanek, zaznaczony literami �
 
 Wieś ciągnęła się wzdłuż jednej drogi. Między nią a Koczałą było boisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) W 1939 roku działały pięćdziesiąt trzy gospodarstwa. Wiele dziewcząt jeździło na sezon do fabryki konserw, a chłopcy do cegielni, czasem aż do Meklemburgii. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
-O latach 1933–1945 wiemy bardzo mało. Na początku marca 1945 roku wieś zajęła radziecka 19. armia. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy.
+O latach 1933–1945 wiemy bardzo mało. Na początku marca 1945 roku wieś zajęła radziecka 19. armia. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy. Na powojennej liście zaginionych jest rolnik Johann Schülke z Lanken, 42 lata, najpewniej stąd. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w marcu 1945 roku w Człuchowie. [80](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · Radar, myśliwce, pieczarki
 
@@ -707,6 +707,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [Plan Odnowy Miejscowości Łękinia i Dźwierzno, załącznik do uchwały Rady Gminy Koczała z 20 X 2010](https://koczala-bip2.alfatv.pl/pobierz/783) · PL  
    Domy z XIX wieku, budynki gospodarcze z galerią, cmentarze, młyn, szkoła w Dźwierznie z 1902 roku, liczba mieszkańców na koniec 2009 roku. — Sprawdzono ze źródłem · XII 2026
+
+80. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Johann Schülke, ur. 18 V 1902, Lanken; Schlochau, III 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
