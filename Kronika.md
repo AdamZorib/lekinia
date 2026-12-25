@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Korzec owsa
 
-Łękinia leży trzy kilometry na zachód od [Koczały](https://adamzorib.github.io/koczala/). [1](https://www.polskawliczbach.pl/wies_Lekinia) Do 1945 roku nazywała się Lanken. W powiecie złotowskim i koło Lipnicy też były wsie o tej nazwie. Dziś obie nazywają się Łąkie. Ich dziejów tu nie opisujemy. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) [39](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+Łękinia leży trzy kilometry na zachód od [Koczały](https://adamzorib.github.io/koczala/). [1](https://www.polskawliczbach.pl/wies_Lekinia) Do 1945 roku nazywała się Lanken. W powiecie złotowskim i koło Lipnicy też były wsie o tej nazwie. Dziś obie nazywają się Łąkie. Ta koło Lipnicy ma [osobną kronikę](https://adamzorib.github.io/lakie/). [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) [39](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 ### „Rola jest tam chora”
 
@@ -374,7 +374,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Szukaj zestawu *Lanken, Kreis Schlochau*. Uważaj na dwie inne wsie. *Lanken, Kreis Flatow* to Łąkie koło Złotowa. *Adlig Lonken*, pisane też Lanken, to Łąkie koło Lipnicy. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) [39](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) Młyn zapisywano osobno jako *Lankner Mühle*. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=70) [30](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up)
+Szukaj zestawu *Lanken, Kreis Schlochau*. Uważaj na dwie inne wsie. *Lanken, Kreis Flatow* to Łąkie koło Złotowa. *Adlig Lonken*, pisane też Lanken, to [Łąkie](https://adamzorib.github.io/lakie/) koło Lipnicy. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) [39](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) Młyn zapisywano osobno jako *Lankner Mühle*. [20](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=70) [30](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n219/mode/1up)
 
 Od 1874 roku urząd stanu cywilnego był w Koczale (*Flötenstein*). [34](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Tam też była parafia katolicka. Ewangelicy jeszcze w 1885 roku należeli do Świeszyna (*Schwessin*) na Pomorzu. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później mieli już parafię w Koczale. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Sprawami sądowymi zajmował się Biały Bór (*Baldenburg*). [28](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17)
 
