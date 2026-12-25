@@ -8,7 +8,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ### „Rola jest tam chora”
 
-16 listopada 1354 roku wielki mistrz Winrich von Kniprode był w Człuchowie. Nadał tam szesnaście [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „naszemu wiernemu” Klausowi Prusowi i jego bratankom. Byli to Petir, Cuniken, Mylos, Walther, Meynken i Hankin. W zamian mieli służyć zbrojnie na wyprawach i pomagać przy budowie zamków. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+16 listopada 1354 roku wielki mistrz Winrich von Kniprode był w [Człuchowie](https://adamzorib.github.io/czluchow/). Nadał tam szesnaście [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „naszemu wiernemu” Klausowi Prusowi i jego bratankom. Byli to Petir, Cuniken, Mylos, Walther, Meynken i Hankin. W zamian mieli służyć zbrojnie na wyprawach i pomagać przy budowie zamków. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Za ziemię oddawano zwykle zboże. Tu mistrz zrobił wyjątek. „Und wenne ouch der ackir do-selbins cranck ist”, zapisał pisarz: ponieważ rola jest tam chora. Słowo „cranck” znaczyło wtedy przede wszystkim „słaba, licha”. Wystarczyło dawać z łanu [korzec](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa na świętego Marcina. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
