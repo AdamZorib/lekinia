@@ -144,7 +144,9 @@ Wieczorem 3 listopada Berndt powiedział proboszczowi, że każdy musi głosowa�
 
 Protest wyborczy w druku sejmowym. O młynarzu Berndcie i dwustu talarach. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
-Kiedy wybierano landrata, wstrzymał się od głosu. W drugim głosowaniu poparł von Kobielinskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99) Śledztwo potwierdziło obietnice częściowo. Landrat dostał tymczasem inny urząd i sprawę zamknięto. [35](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739)
+Kiedy wybierano landrata, wstrzymał się od głosu. W drugim głosowaniu poparł von Kobielinskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99) Młynarz zeznał, że Larz pochwalił go potem za to, że się wstrzymał. Nie naraził się nikomu, a „człowiek interesu musi tak postępować”. [89](https://www.digitale-sammlungen.de/de/view/bsb11177521?page=372) Śledztwo potwierdziło obietnice częściowo. Landrat dostał tymczasem inny urząd i sprawę zamknięto. [35](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739)
+
+W tych samych wyborach w [Cierzniach](https://adamzorib.github.io/cierznie/#noz1873) losowano kandydata za pomocą noża i pasków papieru, a w [Uniechowie](https://adamzorib.github.io/uniechow/#lista1873) nie ogłoszono, że można sprawdzić listę wyborców.
 
 ### Guziki z orzecha
 
@@ -786,6 +788,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Der Gesellige, 4 VIII 1891, nr 179](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3) · DE  
    Johann Berndt sprzedaje młyn wodny Lankenmühle z tartakiem i 500 morgami; miał go 35 lat. — Odczyt ze skanu · XII 2026
+
+89. [Stenographische Berichte des Hauses der Abgeordneten, sesja 1873–1874, druk nr 431 (20 V 1874), s. 2201–2202](https://www.digitale-sammlungen.de/de/view/bsb11177521?page=372) · DE  
+   Zeznania w sprawie młynarza Berndta: obietnice Larza, świadkowie Bork i Lies, słowa o człowieku interesu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
