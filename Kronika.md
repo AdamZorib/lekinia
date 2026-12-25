@@ -202,6 +202,10 @@ Urząd unieważnia zezwolenie Erdmanna Spletta na handel z wozu. [49](https://w
 
 Z północnego wschodu powiatu do najbliższej stacji było trzydzieści kilometrów i więcej. Tym rząd uzasadniał budowę kolei przez Koczałę. [50](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) W listopadzie 1901 roku szukano firmy, która wykopie studnie na nowych stacjach, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) W 1905 roku dworzec liczono już jako osobną osadę. Stał tam jeden dom i mieszkało siedem osób. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
+### Czterysta metrów obok toru
+
+Na początku czerwca 1907 roku mocno padało. Między stacjami Łękinia i Koczała woda podmyła tor. Trzy ostatnie wagony pociągu osobowego wypadły z szyn. Wagon pocztowy jechał około 400 metrów obok toru i mocno się uszkodził. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599315/page/n1) O rannych gazeta nie pisze.
+
 ## 1918–1945 · Dom przy torach
 
 ### Piorun
@@ -339,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 V 1897** — Urząd unieważnia patent Erdmanna Spletta. [49](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
 
 **XI 1901** — Przetarg na studnie na stacjach nowej kolei, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894)
+
+**VI 1907** — Trzy wagony pociągu osobowego wypadają z szyn. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599315/page/n1)
 
 **VI 1926** — Piorun zabija córkę kolejarza. [54](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
 
@@ -791,6 +797,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Stenographische Berichte des Hauses der Abgeordneten, sesja 1873–1874, druk nr 431 (20 V 1874), s. 2201–2202](https://www.digitale-sammlungen.de/de/view/bsb11177521?page=372) · DE  
    Zeznania w sprawie młynarza Berndta: obietnice Larza, świadkowie Bork i Lies, słowa o człowieku interesu. — Tekst rozpoznany maszynowo · XII 2026
+
+90. [Thorner Zeitung, 7 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599315/page/n1) · DE  
+   Wiadomość o wykolejeniu trzech wagonów między stacjami Lanken i Flötenstein. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
