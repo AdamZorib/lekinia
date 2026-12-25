@@ -126,7 +126,7 @@ W 1854 roku zbierano pieniądze dla pogorzelców z Sępólna. Koczała dała 
 
 ### „Nie wie, co ma robić”
 
-Johann Berndt miał młyn za wsią. W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz, urzędnik z Białego Boru, namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
+Johann Berndt miał młyn za wsią. W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz, urzędnik z [Białego Boru](https://adamzorib.github.io/bialy-bor/), namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
 Wieczorem 3 listopada Berndt powiedział proboszczowi, że każdy musi głosować według własnego przekonania. Rano Larz rozmawiał z nim znowu. Potem młynarz przyznał się Lietzowi, elektorowi z Łękini: „nie wie, co ma robić”. [32](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
@@ -184,6 +184,8 @@ Gazeta z Monachium, 23 czerwca. [50](https://www.digitale-sammlungen.de/de/view
 
 ### Szkoła dla wszystkich
 
+W 1887 roku szkoła była katolicka. Wszystkich 98 uczniów miał pod opieką jeden człowiek, Anton Wienke. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
+
 W 1927 roku do szkoły chodziło siedemdziesiąt jeden dzieci katolickich i siedmioro ewangelickich. Uczyły się razem, w trzech klasach. Nauczycieli było dwóch, po jednym z każdego wyznania. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
 ![Domy, jezioro, tory](assets/mapa1935.webp)
@@ -194,7 +196,7 @@ Północna część wsi. Przy lewej krawędzi przystanek, zaznaczony literami �
 
 Wieś ciągnęła się wzdłuż jednej drogi. Między nią a Koczałą było boisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) W 1939 roku działały pięćdziesiąt trzy gospodarstwa. Wiele dziewcząt jeździło na sezon do fabryki konserw, a chłopcy do cegielni, czasem aż do Meklemburgii. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
-O latach 1933–1945 wiemy bardzo mało. Na początku marca 1945 roku wieś zajęła radziecka 19. armia. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy.
+O latach 1933–1945 wiemy bardzo mało. Na początku marca 1945 roku wieś zajęła radziecka 19. armia. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy.
 
 ## Od 1945 · Radar, myśliwce, pieczarki
 
@@ -280,7 +282,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1927** — Wspólna szkoła, 78 dzieci. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
-**III 1945** — Wieś zajmuje 19. armia. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**III 1945** — Wieś zajmuje 19. armia. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — 42 rodziny polskie i 25 ukraińskich. [55](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -350,6 +352,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Martin Tandetzki** — nauczyciel, 1845 rok
 
+**Anton Wienke** — jedyny nauczyciel, 1887 rok
+
 **Johann Cziczewski** — zatrzymany w 1849 roku
 
 **Johann Berndt** — młynarz i elektor, 1873 rok
@@ -374,7 +378,7 @@ Szukaj zestawu *Lanken, Kreis Schlochau*. Uważaj na dwie inne wsie. *Lanken, Kr
 
 Od 1874 roku urząd stanu cywilnego był w Koczale (*Flötenstein*). [34](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Tam też była parafia katolicka. Ewangelicy jeszcze w 1885 roku należeli do Świeszyna (*Schwessin*) na Pomorzu. [36](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) Dziesięć lat później mieli już parafię w Koczale. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Sprawami sądowymi zajmował się Biały Bór (*Baldenburg*). [28](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=17)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -416,7 +420,7 @@ Już Pomorze. W 1968 roku drogę stąd do Łękini wpisano do urzędowego spis
 
 Następna stacja w stronę Miastka, za dawną granicą. [18](https://www.digitale-sammlungen.de/de/view/bsb10000742?page=23) [46](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135)
 
-**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Koczała](https://adamzorib.github.io/koczala/) · [Pieniężnica](https://adamzorib.github.io/pienieznica/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Starzno](https://adamzorib.github.io/starzno/) · [Brzezie](https://adamzorib.github.io/brzezie/) · [Biały Bór](https://adamzorib.github.io/bialy-bor/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Drzonowo](https://adamzorib.github.io/drzonowo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od torów do jeziora
 
@@ -675,10 +679,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [Głos Pomorza, I 2020, obwieszczenie sądu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594) · PL  
    Końcowy podział masy upadłości Pomeranian Mushrooms sp. z o.o. w Pieniężnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+74. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) · DE  
+   S. 118, nr 17: jednoklasowa szkoła katolicka, 98 uczniów, nauczyciel Anton Wienke, ur. 17 XI 1844. — Odczyt ze skanu · XII 2026
+
+75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-75. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+76. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku. Łękinia na początku marca, razem z Bielskiem i Koczałą, 19. armia. Numery dni w marcu są w odczycie nieczytelne. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
