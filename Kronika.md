@@ -190,6 +190,10 @@ Rok później wciąż był w młynie i szukał czeladnika, „zdatnego i trze
 
 Część ziemi przeszła do lasów państwowych. W latach 1894–1896 odłączono od gminy trzy działki i przyłączono je do nadleśnictw. Należały do kupca Lefevre, Johanna Josepha Kanthacka i młynarza Kauna. Razem miały prawie 189 hektarów. [44](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=792) [47](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=409) [48](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=508) W 1895 roku wieś miała 519 mieszkańców. Więcej nie naliczono nigdy. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
+### Sołtys wraca
+
+Sołtys Johann Lietz został zawieszony w urzędzie. Za co, gazeta nie podała. W maju 1895 roku musiano go przywrócić, bo tak zarządził minister. Do urzędu wprowadził go sekretarz wydziału powiatowego z Człuchowa. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n5)
+
 ### Wóz w jednego konia
 
 Erdmann Splett jeździł po wsiach wozem w jednego konia. Sprzedawał kaszę, gont na dachy, kosze i zboże. Zginął mu patent, czyli zezwolenie na handel. W maju 1897 roku urząd ogłosił, że papier jest nieważny. Kosztował 24 marki na rok. [49](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
@@ -339,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1891** — Johann Berndt chce sprzedać młyn po 35 latach. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3)
 
 **1895** — 519 mieszkańców, najwięcej w dziejach. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+**V 1895** — Sołtys Johann Lietz wraca na urząd. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n5)
 
 **15 V 1897** — Urząd unieważnia patent Erdmanna Spletta. [49](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
 
@@ -800,6 +806,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Thorner Zeitung, 7 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599315/page/n1) · DE  
    Wiadomość o wykolejeniu trzech wagonów między stacjami Lanken i Flötenstein. — Odczyt ze skanu · XII 2026
+
+91. [„Der Gesellige”, Grudziądz, nr 107, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n5) · DE  
+   Wiadomość znad pomorskiej granicy z 5 maja: sołtys Lietz znowu na urzędzie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
