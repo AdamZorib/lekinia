@@ -124,7 +124,7 @@ Spis z 1871 roku podaje, kto umiał czytać i pisać. Wśród mieszkańców, 
 
 ### Łąki i pięć groszy
 
-W grudniu 1849 roku pruski sejm miał na liście prośbę z okolicy. Wysłali ją chałupnicy i komornicy z Łękini, Brzezia, Koczały i Hamru. Chcieli, żeby łąki oddawano temu, kto da najwięcej. [27](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598) Czyje to były łąki, druk nie podaje. Odpowiedzi nie znaleźliśmy.
+W grudniu 1849 roku pruski sejm miał na liście prośbę z okolicy. Wysłali ją chałupnicy i komornicy z Łękini, Brzezia, Koczały i Hamru. Chcieli, żeby łąki oddawano temu, kto da najwięcej. [27](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598) Czyje to były łąki, druk nie podaje. Odpowiedzi nie znaleźliśmy. Dwa miesiące wcześniej Łękinia i pięć innych wsi prosiły sejm o ściółkę z królewskiego lasu. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28) Więcej o tym jest w [kronice Bielska](https://adamzorib.github.io/bielsko/#sciolka1849).
 
 W 1854 roku zbierano pieniądze dla pogorzelców z Sępólna. Koczała dała ponad talar. Łękinia pięć groszy i pięć fenigów, najmniej na całej liście. [29](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293) Rok później za 440 talarów nawodniono tu trzydzieści osiem mórg łąk. [4](https://www.digitale-sammlungen.de/de/view/bsb11523031?page=870)
 
@@ -238,7 +238,7 @@ Po polsku: pierwsza posada nauczyciela. Lanken to dawna nazwa Łękini. [95](htt
 
 ### Przystanek
 
-Z północnego wschodu powiatu do najbliższej stacji było trzydzieści kilometrów i więcej. Tym rząd uzasadniał budowę kolei przez Koczałę. [50](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) Na początku listopada 1898 roku gazeta opisała trasę. Przy [Bielsku](https://adamzorib.github.io/bielsko/) i Koczale napisała „Bahnhof”, czyli dworzec. Przy Łękini tego słowa nie ma. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2) W listopadzie 1901 roku szukano firmy, która wykopie studnie na nowych stacjach, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) W 1905 roku dworzec liczono już jako osobną osadę. Stał tam jeden dom i mieszkało siedem osób. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Z północnego wschodu powiatu do najbliższej stacji było trzydzieści kilometrów i więcej. Tym rząd uzasadniał budowę kolei przez Koczałę. [50](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) Na początku listopada 1898 roku gazeta opisała trasę. Przy [Bielsku](https://adamzorib.github.io/bielsko/) i Koczale napisała „Bahnhof”, czyli dworzec. Przy Łękini tego słowa nie ma. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2) W listopadzie 1901 roku szukano firmy, która wykopie studnie na nowych stacjach, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Od 1 listopada 1902 roku miały się tu zatrzymywać pociągi, ale tylko dla podróżnych. Towaru przystanek nie przyjmował. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) W 1905 roku dworzec liczono już jako osobną osadę. Stał tam jeden dom i mieszkało siedem osób. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ### Czterysta metrów obok toru
 
@@ -390,6 +390,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 IX 1849** — Gazeta opisuje wejście wojska do wsi. Mogło chodzić o Łąkie. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
 
+**12 X 1849** — Prośba sześciu wsi o ściółkę z lasu. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28)
+
 **19 XII 1849** — Prośba o łąki w pruskim sejmie. [27](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598)
 
 **1854** — Pięć groszy dla Sępólna. [29](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293)
@@ -425,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 VI 1900** — Wolna pierwsza posada nauczyciela. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246)
 
 **XI 1901** — Przetarg na studnie na stacjach nowej kolei, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894)
+
+**1 XI 1902** — Zapowiedziane otwarcie przystanku dla podróżnych. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
 
 **VI 1907** — Trzy wagony pociągu osobowego wypadają z szyn. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599315/page/n1)
 
@@ -955,6 +959,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Magdeburgische Zeitung, 30 IX 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5PVI4ZHL5COBO57CSGK7B7AFOTFLYEI?issuepage=2) · DE  
    ta sama wiadomość o wojsku, nazwa wsi „Lonken” — Odczyt ze skanu · XII 2026
+
+112. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+   S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
+
+113. [Verhandlungen der Zweiten Kammer, 12 X 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28) · DE  
+   S. 28: spis próśb do pruskiego sejmu, numer 470. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
