@@ -302,6 +302,14 @@ Na przełomie kwietnia i maja 1969 roku przyjechał tu cały pułk myśliwski 
 
 Z tego lotniska korzystała też eskadra holownicza z Redzikowa. Jeden z jej samolotów, LiM-5, stoi najpewniej na cokole w Miastku. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66599) Kto i kiedy zbudował lotnisko, nie ustaliliśmy.
 
+### Koszary na sprzedaż
+
+W październiku 1995 roku wojsko jeszcze było w Łękini. Miało dać grochówkę na zjazd niepełnosprawnych w Miastku. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) W listopadzie 2000 roku dawny konserwator koszar mówił, że jednostkę zlikwidowano trzy lata wcześniej, czyli najpewniej około 1997 roku. Co to była za jednostka, gazeta nie napisała. Kotłownię wyremontowano rok przed likwidacją za prawie 200 tysięcy złotych. Od trzech lat nikt jej nie używał. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
+
+Koszary to było osiem budynków na niecałych dwóch hektarach. Od września 1999 roku odbyły się trzy przetargi. Cena wyjściowa wynosiła 680 tysięcy złotych i nikt się nie zgłosił. Urzędniczka z agencji wojskowej tłumaczyła, że stoją w takim miejscu, że trudno znaleźć chętnego. Pusty był też blok, w którym mieszkało kiedyś 17 rodzin. Na parterze był w nim sklep. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939) W marcu 2001 roku koszary były już sprzedane, dużo taniej. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
+
+„Przed zlikwidowaniem jednostki żyło nam się zupełnie inaczej”, mówił sołtys. Ludzie wynajmowali kwatery rodzinom żołnierzy. Sklepy miały większe obroty, we wsi były dyskoteki i łatwiej było o pracę. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
+
 ### Odporne świnie
 
 W marcu 2001 roku mieszkańcy spotkali się z wójtem. Były dwa tematy: wielka chlewnia i ośrodek dla uzależnionych w dawnych koszarach. Część ludzi bała się, że do ośrodka przyjadą zakażeni HIV, i wolała już świnie. Są odporne na AIDS, komentowano na sali. Chlewni też się bano, bo oznaczała zapach i ciężarówki. Kiedy takie przejeżdżają, mówił jeden z mężczyzn, „grzejniki aż podskakują”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) Wójt mówił o skandalu. Koszary wyceniono na ponad 1,8 miliona złotych, a sprzedano za pięćdziesiąt tysięcy. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
@@ -321,6 +329,12 @@ Na opuszczonym lotnisku odbarwiano olej opałowy i sprzedawano go jako paliwo d
 Spierano się też o podatek. Gmina [Rzeczenica](https://adamzorib.github.io/rzeczenica/) pobrała go od wojskowej agencji za około trzysta hektarów lotniska. W 2005 roku miała oddać 188 tysięcy złotych. Gmina Koczała nic nie pobrała, więc nie miała czego oddawać. „Woleliśmy się nie wychylać”, powiedział jej wójt. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
 
 Potem przyszły grzyby. W hangarach po myśliwcach rosły pieczarki, które trafiały do Holandii i Belgii. „Pieczarki startują z lotniska”, napisała gazeta w 2007 roku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Najpewniej prowadziła je spółka Pomeranian Mushrooms z Pieniężnicy. Upadła, a w styczniu 2020 roku ogłoszono plan ostatniego podziału jej majątku. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
+
+### Stół do tenisa
+
+W czerwcu 2007 roku gazeta podała, że Łękinia dostanie z fundacji 2600 złotych na wakacje dla dzieci. Do konkursu zgłoszono 750 projektów, wybrano 181. Zaplanowano dziesięć dni zajęć w świetlicy. Był tam stół do tenisa i gry. „Rodziców często nie stać na opłacenie swoim dzieciom obozów i kolonii”, tłumaczyli autorzy projektu. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
+
+Pod koniec tego samego roku czterech tenisistów z Łękini wygrało turniej w gminie Koczała. Grały w nim cztery sołectwa. Gazeta zauważyła, że rok wcześniej też nie było na nich silnych. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
 
 ### Plaża i bociany
 
@@ -422,6 +436,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1991** — Ostatnie pociągi. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
+**XI 2000** — Gazeta o koszarach, których nikt nie chce kupić. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
+
 **III 2001** — Zebranie o chlewni i ośrodku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
 **I 2002** — Plan rurociągu z gnojowicą do Koczały. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377)
@@ -431,6 +447,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IV 2003** — Pożar młodego lasu. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546)
 
 **2007** — Pieczarki w hangarach po myśliwcach. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
+
+**XII 2007** — Gazeta: Łękinia wygrywa turniej tenisa stołowego sołectw. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
 
 **V 2009** — Mieszkańcy kończą porządki nad jeziorem. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354)
 
@@ -905,6 +923,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 28 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11) · DE  
    S. 11. Wykaz scaleń gruntów. Przy Łękini dopisek: „zwecks Aufforstung”, czyli pod zalesienie — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Głos Pomorza, 4 X 1995, nr 230 (13379)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) · PL  
+   S. 8: zapowiedź zjazdu niepełnosprawnych w Miastku, poczęstunek od jednostki wojskowej z Łękini. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 XI 2000, nr 46 (107)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939) · PL  
+   S. 5: reportaż o koszarach po zlikwidowanej jednostce, rozmowy z dawnym konserwatorem, sołtysem i urzędniczką Agencji Mienia Wojskowego. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060) · PL  
+   S. 7: Bielsko i Łękinia wygrały konkurs „Pożyteczne wakacje 2007”, plan zajęć w świetlicy. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) · PL  
+   S. 10: turniej tenisa stołowego sołectw gminy Koczała, wygrywa Łękinia. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
