@@ -210,7 +210,7 @@ W sierpniu 1891 roku Johann Berndt dał ogłoszenie do gazety. Był to młynar
 
 Johann Berndt ogłasza sprzedaż młyna pod Łękinią, sierpień 1891 roku. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3)
 
-Rok później wciąż był w młynie i szukał czeladnika, „zdatnego i trzeźwego”. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_190_245942) Pod koniec 1895 roku młyn miał już Carl Kaun. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) W maju 1903 roku Karl Kaun był w pierwszym zarządzie kasy oszczędności i pożyczek w [Koczale](https://adamzorib.github.io/koczala/). Razem z nim zasiadał tam gospodarz Martin Bork z Łękini. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPKWLGHGU3XTT7KLWMTU2KZSQXRTSSUC?issuepage=24)
+Rok później wciąż był w młynie i szukał czeladnika, „zdatnego i trzeźwego”. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_190_245942) Pod koniec 1895 roku młyn miał już Carl Kaun. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) Pod koniec stycznia 1901 roku gazeta wydrukowała listę przysięgłych. Byli to mieszkańcy okolicy, którzy od 4 lutego mieli w Chojnicach rozstrzygać o winie oskarżonych. Jest na niej młynarz „Kann” z Łękini, najpewniej właśnie Kaun. Powiatu nie podano. Zapowiedziano też głośny proces [Moritza Lewy’ego](https://adamzorib.github.io/brzezno/#proces), Żyda z Chojnic, o fałszywe zeznanie. Czy młynarz sądził akurat jego, nie wiemy. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XYX6BWEM32ZHGPQ63PAQZIKAILJZDV?issuepage=2) W maju 1903 roku Karl Kaun był w pierwszym zarządzie kasy oszczędności i pożyczek w [Koczale](https://adamzorib.github.io/koczala/). Razem z nim zasiadał tam gospodarz Martin Bork z Łękini. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPKWLGHGU3XTT7KLWMTU2KZSQXRTSSUC?issuepage=24)
 
 ### Były burmistrz
 
@@ -233,6 +233,14 @@ Erdmann Splett jeździł po wsiach wozem w jednego konia. Sprzedawał kaszę, g
 ![Zgubiony patent](assets/patent1897.webp)
 
 Urząd unieważnia zezwolenie Erdmanna Spletta na handel z wozu. [50](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
+
+### Nowa parafia
+
+W listopadzie 1899 roku gazeta napisała, że spełniło się „gorące życzenie” ewangelików w [Koczale](https://adamzorib.github.io/koczala/). Władze uznały ich samodzielną parafię. Miały do niej należeć także Łękinia i Hamer, a oprócz nich [Bielsko](https://adamzorib.github.io/bielsko/) i Dźwierzno. Pastor mieszkał w Koczale. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18)
+
+![Nowa parafia](assets/u_parafia1899l.webp)
+
+Wiadomość z Koczały z 15 listopada 1899 roku. Wśród wsi nowej parafii jest „Lanken”, czyli Łękinia. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18)
 
 ### Szukają nauczyciela
 
@@ -354,6 +362,10 @@ W czerwcu 2007 roku gazeta podała, że Łękinia dostanie z fundacji 2600 z�
 
 Pod koniec tego samego roku czterech tenisistów z Łękini wygrało turniej w gminie Koczała. Grały w nim cztery sołectwa. Gazeta zauważyła, że rok wcześniej też nie było na nich silnych. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
 
+### Pożar na niby
+
+14 maja 2008 roku około wpół do jedenastej nad lasem koło Łękini pojawił się dym. Był z rac. Przyjechało 63 strażaków, zawodowych i ochotników. Śmigłowiec kilka razy zrzucał po 500 litrów wody. Ćwiczyli gaszenie dwunastu hektarów lasu. Skończyli po około godzinie. Prawdziwy taki pożar gasiliby kilka, a nawet kilkanaście godzin, tłumaczyła straż z Człuchowa. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509)
+
 ### Plaża i bociany
 
 Wiosną 2009 roku mieszkańcy oczyścili dwieście metrów brzegu jeziora. Pięć tysięcy złotych dał Poldanor, ta sama firma, która planowała chlewnię. Reszta to była ich praca. Zrobili zjazd do plaży, postawili stoły i na koniec zapalili ognisko. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) Rok później, w czerwcu, przeszła nawałnica. Zerwała część dachu i strąciła gniazdo bocianów. Dwa młode zginęły, a matka była ranna. Jedną stodołę trzeba było rozebrać. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
@@ -436,7 +448,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1898** — Gazeta opisuje trasę przyszłej kolei. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2)
 
+**XI 1899** — Gazeta: Łękinia ma należeć do nowej ewangelickiej parafii w Koczale. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18)
+
 **1 VI 1900** — Wolna pierwsza posada nauczyciela. [97](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246)
+
+**I 1901** — Młynarz, najpewniej z Łękini, na liście przysięgłych w Chojnicach. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XYX6BWEM32ZHGPQ63PAQZIKAILJZDV?issuepage=2)
 
 **XI 1901** — Przetarg na studnie na stacjach nowej kolei, także w Łękini. [52](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894)
 
@@ -475,6 +491,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2007** — Pieczarki w hangarach po myśliwcach. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
 **XII 2007** — Gazeta: Łękinia wygrywa turniej tenisa stołowego sołectw. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
+
+**14 V 2008** — Strażacy ćwiczą gaszenie lasu. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509)
 
 **V 2009** — Mieszkańcy kończą porządki nad jeziorem. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354)
 
@@ -994,6 +1012,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4153: młyn wodny, „Łąki, gm. Koczała”, Klemmer Edward. — Odczyt ze skanu · XII 2026
+
+119. [Staatsbürger-Zeitung, Berlin, 30 I 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XYX6BWEM32ZHGPQ63PAQZIKAILJZDV?issuepage=2) · DE  
+   S. 2: lista przysięgłych do sądu w Chojnicach, wśród nich „Mühlenbesitzer Kann-Lanken”. Gazeta antysemicka. — Odczyt ze skanu · XII 2026
+
+120. [Der Reichsbote, Berlin, 19 XI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) · DE  
+   S. 18: nowa ewangelicka parafia w Koczale, należy do niej „Lanken”. — Odczyt ze skanu · XII 2026
+
+121. [„Dziennik Człuchowski”, 23 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509) · PL  
+   „Las się palił na niby”: ćwiczenia strażaków koło Łękini 14 maja. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
