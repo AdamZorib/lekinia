@@ -204,7 +204,7 @@ W sierpniu 1891 roku Johann Berndt dał ogłoszenie do gazety. Był to młynar
 
 Johann Berndt ogłasza sprzedaż młyna pod Łękinią, sierpień 1891 roku. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3)
 
-Rok później wciąż był w młynie i szukał czeladnika, „zdatnego i trzeźwego”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_190_245942) Pod koniec 1895 roku młyn miał już Carl Kaun. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634)
+Rok później wciąż był w młynie i szukał czeladnika, „zdatnego i trzeźwego”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_190_245942) Pod koniec 1895 roku młyn miał już Carl Kaun. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) W maju 1903 roku Karl Kaun był w pierwszym zarządzie kasy oszczędności i pożyczek w [Koczale](https://adamzorib.github.io/koczala/). Razem z nim zasiadał tam gospodarz Martin Bork z Łękini. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPKWLGHGU3XTT7KLWMTU2KZSQXRTSSUC?issuepage=24)
 
 ### Były burmistrz
 
@@ -965,6 +965,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 113. [Verhandlungen der Zweiten Kammer, 12 X 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28) · DE  
    S. 28: spis próśb do pruskiego sejmu, numer 470. — Odczyt ze skanu · XII 2026
+
+114. [Deutscher Reichsanzeiger, 3 VI 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPKWLGHGU3XTT7KLWMTU2KZSQXRTSSUC?issuepage=24) · DE  
+   S. 24, rejestr spółdzielni sądu w Białym Borze, 25 V 1903: w zarządzie kasy z Koczały są Karl Kaun z Lankener Mühle i Martin Bork z Lanken. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
