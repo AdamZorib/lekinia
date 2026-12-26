@@ -86,6 +86,10 @@ W 1789 roku wieś miała czternaście [dymów](https://adamzorib.github.io/cza
 
 Mapa Schroettera. Kolorowy pas to granica. Zaraz za nią leżą wsie Reinfeld i Heinrichsdorf. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg)
 
+### Dwa jeziora na sprzedaż
+
+W 1837 roku państwo sprzedawało dwa jeziora koło Łękini. W ogłoszeniu nazywają się Lanken-See i Bärs-See. [108](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n237/mode/1up) Licytację wyznaczono na 23 maja w urzędzie w Białym Borze. Kupujący musiał pokazać, że go na to stać, i od razu dać zabezpieczenie. [109](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n238/mode/1up) Czy ktoś kupił jeziora, nie wiemy.
+
 ### Sześć zagród
 
 W 1840 roku ogień zabrał domy sześciu rodzinom. W urzędowym wykazie są Lorenz, Johann i Peter Lietz, Mathias i Johann Kanthak oraz wdowa Kanthak. Każdy stracił dom, stodołę i stajnię. Razem dostali 370 talarów odszkodowania. Najmniej, trzydzieści, dostał Johann Lietz, a wdowa czterdzieści pięć. [21](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=163) Czy to był jeden pożar, wykaz nie mówi. Najpewniej tak.
@@ -104,15 +108,17 @@ Ogłoszenie C. Schulzego z 15 czerwca. [22](https://www.digitale-sammlungen.de/
 
 ### Trzy godziny
 
-W czerwcu 1845 roku posadę nauczyciela dostał na stałe Martin Tandetzki. [23](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=544) Potem, gdy wprowadzano ordynację szkolną, nauczycielowi w Łękini przyznano dopłatę do pensji. Miała ją płacić wieś. Wieś odmówiła. Nie pomogły namowy ani przymus. W 1849 roku [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) poprosił o wojsko. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Czy chodziło jeszcze o Tandetzkiego, gazeta nie podała.
+W czerwcu 1845 roku posadę nauczyciela dostał na stałe Martin Tandetzki. [23](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=544) Potem, gdy wprowadzano ordynację szkolną, nauczycielowi, może właśnie w Łękini, przyznano dopłatę do pensji. Miała ją płacić wieś. Wieś odmówiła. Nie pomogły namowy ani przymus. W 1849 roku [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) poprosił o wojsko. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Czy chodziło jeszcze o Tandetzkiego, gazeta nie podała.
 
 Żołnierze nie chcieli użyć broni bez ostatecznej potrzeby. Z trudem złapali jednego z przywódców, Johanna Cziczewskiego. Wtedy dwaj inni uciekli, a ludzie powoli się rozeszli. Trwało to około trzech godzin. Potem zaczęto ściągać pieniądze i zaraz skończono, bo wszyscy dłużnicy przybiegli zapłacić sami. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
 
 ![Trzy godziny](assets/nauczyciel1849.webp)
 
-Relacja z Łękini w berlińskiej gazecie, 29 września. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
+Berlińska gazeta o wojsku w „Lanken”, 29 września. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
 
-Zatrzymano sześć osób. Niektóre podejrzewano też o wcześniejsze próby rabunku. Znamy tylko tę jedną relację, a pisał ją ktoś przychylny władzy. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Co było dalej z zatrzymanymi, nie wiemy.
+Zatrzymano sześć osób. Niektóre podejrzewano też o wcześniejsze próby rabunku. Relację pisał ktoś przychylny władzy. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Co było dalej z zatrzymanymi, nie wiemy.
+
+Nie jest pewne, czy wojsko weszło właśnie do Łękini. Gazeta, którą tu streszczamy, pisze „Lanken”. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Inna berlińska gazeta z tego samego dnia i gazeta z Magdeburga piszą „Lonken”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NAOVWIVQ5D7GZ7DIAC22IWGMK7TMYBOU?issuepage=4) [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5PVI4ZHL5COBO57CSGK7B7AFOTFLYEI?issuepage=2) Tak nazywało się [Łąkie](https://adamzorib.github.io/lakie/). Wszystkie trzy powtarzają najpewniej jedną wiadomość z biuletynu dla gazet. Przy przepisywaniu ktoś pomylił literę, ale nie wiemy kto.
 
 Spis z 1871 roku podaje, kto umiał czytać i pisać. Wśród mieszkańców, którzy skończyli dziesięć lat, umiało 215, a 64 nie. [33](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
@@ -374,13 +380,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1789** — Czternaście dymów. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262)
 
+**23 V 1837** — Termin licytacji dwóch jezior. [109](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n238/mode/1up)
+
 **1840** — Sześć spalonych zagród. [21](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=163)
 
 **15 VI 1844** — Młyn na sprzedaż. [22](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=389)
 
 **19 VI 1845** — Martin Tandetzki zostaje nauczycielem na stałe. [23](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=544)
 
-**29 IX 1849** — Gazeta opisuje wejście wojska do wsi. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
+**29 IX 1849** — Gazeta opisuje wejście wojska do wsi. Mogło chodzić o Łąkie. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831)
 
 **19 XII 1849** — Prośba o łąki w pruskim sejmie. [27](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598)
 
@@ -507,7 +515,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Anton Wienke** — jedyny nauczyciel, 1887 rok
 
-**Johann Cziczewski** — zatrzymany w 1849 roku
+**Johann Cziczewski** — zatrzymany w 1849 roku, tu albo w Łąkiem
 
 **Johann Albert Hinz** — podoficer ranny pod Sadową w 1866 roku
 
@@ -605,7 +613,7 @@ Stąd woda płynęła do młyna. [9](http://maps.mapywig.org/m/German_maps/serie
 
 Łękinia, bis 1945 Lanken, liegt drei Kilometer westlich von Flötenstein (Koczała). Am 16. November 1354 verlieh Hochmeister Winrich von Kniprode dem „getruwen Claws Prusen“ und seinen Brudersöhnen sechzehn Hufen. Weil „der ackir do-selbins cranck ist“, genügte ein Scheffel Hafer von der Hufe. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1598 wurde das Dorf neu angelegt, die Schulzen Martin Koneffke und Andres Kumißke zahlten zweihundert Taler. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) 1620 durfte Martin Kanthak eine Bienenheide roden, den Honigzins musste er weiter vom Acker zahlen. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Im Jahr 1849 rückte Militär ein, weil die Gemeinde dem Lehrer den Zuschuss verweigerte. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) 1890 stand Lanken im Kreis an erster Stelle bei den Sachsengängern: 74 von 451 Einwohnern. [41](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Im Juni 1926 erschlug der Blitz die etwa sechzehnjährige Tochter des Eisenbahners Kanthak. [54](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
+Im Jahr 1849 rückte Militär ein, weil die Gemeinde dem Lehrer den Zuschuss verweigerte. [26](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Zwei andere Zeitungen schreiben allerdings „Lonken“. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NAOVWIVQ5D7GZ7DIAC22IWGMK7TMYBOU?issuepage=4) [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5PVI4ZHL5COBO57CSGK7B7AFOTFLYEI?issuepage=2) 1890 stand Lanken im Kreis an erster Stelle bei den Sachsengängern: 74 von 451 Einwohnern. [41](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Im Juni 1926 erschlug der Blitz die etwa sechzehnjährige Tochter des Eisenbahners Kanthak. [54](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
 
 Einwohner: 378 im Jahr 1871, 519 im Jahr 1895, 374 im Jahr 1939. [33](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [57](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
@@ -935,6 +943,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) · PL  
    S. 10: turniej tenisa stołowego sołectw gminy Koczała, wygrywa Łękinia. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Amtsblatt der Regierung zu Marienwerder, 1837, s. 124](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n237/mode/1up) · DE  
+   jeziora koło Łękini na sprzedaż, początek — Odczyt ze skanu · XII 2026
+
+109. [Amtsblatt der Regierung zu Marienwerder, 1837, s. 125](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n238/mode/1up) · DE  
+   jeziora na sprzedaż: termin, warunki i podpis urzędu z 22 lutego 1837 roku — Odczyt ze skanu · XII 2026
+
+110. [Berlinische Nachrichten, 29 IX 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NAOVWIVQ5D7GZ7DIAC22IWGMK7TMYBOU?issuepage=4) · DE  
+   ta sama wiadomość o wojsku, nazwa wsi „Lonken” — Odczyt ze skanu · XII 2026
+
+111. [Magdeburgische Zeitung, 30 IX 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5PVI4ZHL5COBO57CSGK7B7AFOTFLYEI?issuepage=2) · DE  
+   ta sama wiadomość o wojsku, nazwa wsi „Lonken” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
