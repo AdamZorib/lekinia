@@ -136,7 +136,7 @@ Zabici i ranni z 61. pułku piechoty. Hinz z Łękini jest na dole. [31](http
 
 ### „Nie wie, co ma robić”
 
-Johann Berndt miał młyn za wsią. W 1867 roku skarżył się w sejmie, że młynarz Pippow z dzisiejszego Sporysza dostaje drewno z lasów państwowych poniżej ceny. [32](https://www.digitale-sammlungen.de/de/view/bsb10517813?page=615) W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz, urzędnik z [Białego Boru](https://adamzorib.github.io/bialy-bor/), namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
+Johann Berndt miał młyn za wsią. W 1867 roku skarżył się w sejmie, że młynarz Pippow z dzisiejszego Sporysza dostaje drewno z lasów państwowych poniżej ceny. [32](https://www.digitale-sammlungen.de/de/view/bsb10517813?page=615) W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz, urzędnik z Białego Boru, namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
 Wieczorem 3 listopada Berndt powiedział proboszczowi, że każdy musi głosować według własnego przekonania. Rano Larz rozmawiał z nim znowu. Potem młynarz przyznał się Lietzowi, elektorowi z Łękini: „nie wie, co ma robić”. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
@@ -186,6 +186,10 @@ Johann Berndt ogłasza sprzedaż młyna pod Łękinią, sierpień 1891 roku. [8
 
 Rok później wciąż był w młynie i szukał czeladnika, „zdatnego i trzeźwego”. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_190_245942) Pod koniec 1895 roku młyn miał już Carl Kaun. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634)
 
+### Były burmistrz
+
+Do wiosny 1894 roku szkoły w Łękini pilnował Sylvester z [Białego Boru](https://adamzorib.github.io/bialy-bor/). Był kiedyś burmistrzem, najpewniej właśnie tam. W marcu gazeta podała, że urząd zwolnił go z tego zadania. Szkołę wziął pod opiekę powiatowy inspektor Kathlun z [Przechlewa](https://adamzorib.github.io/przechlewo/). [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_074_246762/page/n4) Dlaczego, nie napisano.
+
 ### Las wraca
 
 Część ziemi przeszła do lasów państwowych. W latach 1894–1896 odłączono od gminy trzy działki i przyłączono je do nadleśnictw. Należały do kupca Lefevre, Johanna Josepha Kanthacka i młynarza Kauna. Razem miały prawie 189 hektarów. [44](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=792) [47](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=409) [48](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=508) W 1895 roku wieś miała 519 mieszkańców. Więcej nie naliczono nigdy. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
@@ -202,9 +206,17 @@ Erdmann Splett jeździł po wsiach wozem w jednego konia. Sprzedawał kaszę, g
 
 Urząd unieważnia zezwolenie Erdmanna Spletta na handel z wozu. [49](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
 
+### Szukają nauczyciela
+
+Od 1 czerwca 1900 roku pierwsza posada nauczyciela w Łękini miała być wolna. Szukano katolika. Chętni mieli wysłać świadectwa do inspektora w Przechlewie. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246) W urzędowym wykazie z listopada 1900 roku łękińska szkoła jest już wspólna dla katolików i ewangelików. Miała dwie posady nauczycieli. [96](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+
+![„Die 1. Lehrerstelle”](assets/u_posada1900.webp)
+
+Po polsku: pierwsza posada nauczyciela. Lanken to dawna nazwa Łękini. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246)
+
 ### Przystanek
 
-Z północnego wschodu powiatu do najbliższej stacji było trzydzieści kilometrów i więcej. Tym rząd uzasadniał budowę kolei przez Koczałę. [50](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) W listopadzie 1901 roku szukano firmy, która wykopie studnie na nowych stacjach, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) W 1905 roku dworzec liczono już jako osobną osadę. Stał tam jeden dom i mieszkało siedem osób. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Z północnego wschodu powiatu do najbliższej stacji było trzydzieści kilometrów i więcej. Tym rząd uzasadniał budowę kolei przez Koczałę. [50](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) Na początku listopada 1898 roku gazeta opisała trasę. Przy [Bielsku](https://adamzorib.github.io/bielsko/) i Koczale napisała „Bahnhof”, czyli dworzec. Przy Łękini tego słowa nie ma. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2) W listopadzie 1901 roku szukano firmy, która wykopie studnie na nowych stacjach, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) W 1905 roku dworzec liczono już jako osobną osadę. Stał tam jeden dom i mieszkało siedem osób. [52](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ### Czterysta metrów obok toru
 
@@ -280,6 +292,12 @@ W marcu 2001 roku mieszkańcy spotkali się z wójtem. Były dwa tematy: wiel
 
 Wójt był przeciw ośrodkowi, ale po dwóch tygodniach zmienił zdanie. Dziesięciu z dwunastu obecnych radnych zagłosowało za zmianą planu, która na to pozwalała. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) „Ostatecznie powstała zarówno ferma, i ośrodek”, napisała gazeta pod koniec roku. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) Pierwsi pacjenci przyjechali 4 marca 2002 roku. Jesienią trzydziestu ochotników z Ameryki przez tydzień robiło z żołnierskich sal małe pokoje. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Leczyło się tu wtedy osiemnaście osób. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Dziesięć lat później ośrodek działał nadal. [6](https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_16%E2%80%93ty_Zjazd_Absolwent%C3%B3w_Teen_Challenge.JPG)
 
+Na początku stycznia 2002 roku wójt gminy opowiadał o jeszcze jednym planie. Gnojowica z fermy w Łękini miała płynąć rurociągiem do Koczały. Tam powstałby z niej gaz, a z gazu prąd i ciepło dla osiedla. Budowę chciano zacząć latem. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377) W 2009 roku otwarto w Koczale wytwórnię prądu z biogazu. Pisze o niej [kronika Koczały](https://adamzorib.github.io/koczala/#dunczyk). Czy to ten sam plan i czy powstał rurociąg z Łękini, nie sprawdziliśmy.
+
+### Śmigłowiec nie był potrzebny
+
+W poniedziałek 14 kwietnia 2003 roku zapalił się młody las w Łękini. Zaczęło się od iskry z urządzenia do wypalania drewna. Zagrożonych było kilkaset hektarów lasu, więc strażacy wezwali śmigłowiec. Opanowali ogień, zanim doleciał. Spaliło się kilka hektarów poszycia. Gazeta pisała, że większość sadzonek pewnie da się uratować. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546)
+
 ### Pieczarki startują
 
 Na opuszczonym lotnisku odbarwiano olej opałowy i sprzedawano go jako paliwo do samochodów. Pod koniec listopada 2001 roku wykryła to policja z Człuchowa. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67378) Olej opałowy barwiono na czerwono, bo był tańszy. Kto usunął kolor, mógł go sprzedać drożej. Gazeta pisała o ponad sześciu milionach złotych. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67378) W 2005 roku stanęło za to przed sądem jedenaście osób. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) Wyroku nie sprawdziliśmy.
@@ -350,11 +368,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1891** — Johann Berndt chce sprzedać młyn po 35 latach. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3)
 
+**III 1894** — Szkoła dostaje nowego inspektora. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_074_246762/page/n4)
+
 **1895** — 519 mieszkańców, najwięcej w dziejach. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 **V 1895** — Sołtys Johann Lietz wraca na urząd. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n5)
 
 **15 V 1897** — Urząd unieważnia patent Erdmanna Spletta. [49](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
+
+**XI 1898** — Gazeta opisuje trasę przyszłej kolei. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2)
+
+**1 VI 1900** — Wolna pierwsza posada nauczyciela. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246)
 
 **XI 1901** — Przetarg na studnie na stacjach nowej kolei, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894)
 
@@ -378,7 +402,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 2001** — Zebranie o chlewni i ośrodku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
+**I 2002** — Plan rurociągu z gnojowicą do Koczały. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377)
+
 **4 III 2002** — Pierwsi pacjenci ośrodka. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+**14 IV 2003** — Pożar młodego lasu. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546)
 
 **2007** — Pieczarki w hangarach po myśliwcach. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
 
@@ -822,6 +850,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 80 wpisów z miejscem Lanken, Kreis Schlochau, 63 różne nazwiska z imieniem, 14 ze słowem „tot”. Także z przekręconą nazwą, na przykład Lauken. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 74, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_074_246762/page/n4) · DE  
+   Wiadomość o szkole w „Lanken, Kreis Schlochau”: zmiana inspektora — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, Grudziądz, nr 256, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2) · DE  
+   Wiadomość z Przechlewa: przebieg nowej linii kolejowej — Odczyt ze skanu · XII 2026
+
+95. [Amtsblatt der Kgl. Regierung zu Marienwerder, nr 23, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246) · DE  
+   S. 226: wolna pierwsza posada nauczyciela w „Lanken, Kreis Schlochau” — Odczyt ze skanu · XII 2026
+
+96. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 48: szkoła w Lanken wspólna dla wyznań („par.”), dwie posady nauczycieli. Wykaz składek do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+97. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 1/166 z 4 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377) · PL  
+   Plan biogazowni w Koczale, zasilanej z fermy w Łękini — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 IV 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546) · PL  
+   S. 3, „Bardzo gorąca wiosna”: pożar młodnika w Łękini. Dzień obliczony: poniedziałek przed piątkiem 18 kwietnia — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
