@@ -930,7 +930,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8. Prośba komitetu z 12 lipca 1889 o pomoc po gradzie w Koczale i Łękini — Odczyt ze skanu · XII 2026
 
 103. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 28 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11) · DE  
-   S. 11. Wykaz scaleń gruntów. Przy Łękini dopisek: „zwecks Aufforstung”, czyli pod zalesienie — Tekst rozpoznany maszynowo · XII 2026
+   S. 11. Wykaz scaleń gruntów. Przy Łękini dopisek: „zwecks Aufforstung”, czyli pod zalesienie — Odczyt ze skanu · XII 2026
 
 104. [Głos Pomorza, 4 X 1995, nr 230 (13379)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) · PL  
    S. 8: zapowiedź zjazdu niepełnosprawnych w Miastku, poczęstunek od jednostki wojskowej z Łękini. — Tekst rozpoznany maszynowo · XII 2026
