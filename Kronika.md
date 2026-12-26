@@ -208,7 +208,7 @@ Urząd unieważnia zezwolenie Erdmanna Spletta na handel z wozu. [49](https://w
 
 ### Szukają nauczyciela
 
-Od 1 czerwca 1900 roku pierwsza posada nauczyciela w Łękini miała być wolna. Szukano katolika. Chętni mieli wysłać świadectwa do inspektora w Przechlewie. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246) W urzędowym wykazie z listopada 1900 roku łękińska szkoła jest już wspólna dla katolików i ewangelików. Miała dwie posady nauczycieli. [96](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+Od 1 czerwca 1900 roku pierwsza posada nauczyciela w Łękini miała być wolna. Szukano katolika. Chętni mieli wysłać świadectwa do inspektora w Przechlewie. [95](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246) W urzędowym wykazie z listopada 1900 roku Łękinia ma dwie posady nauczycieli. Wpisano przy niej oba wyznania, katolickie i ewangelickie. [96](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ![„Die 1. Lehrerstelle”](assets/u_posada1900.webp)
 
@@ -861,7 +861,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 226: wolna pierwsza posada nauczyciela w „Lanken, Kreis Schlochau” — Odczyt ze skanu · XII 2026
 
 96. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
-   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 48: szkoła w Lanken wspólna dla wyznań („par.”), dwie posady nauczycieli. Wykaz składek do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 48: Lanken, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 97. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 1/166 z 4 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377) · PL  
    Plan biogazowni w Koczale, zasilanej z fermy w Łękini — Tekst rozpoznany maszynowo · XII 2026
