@@ -848,7 +848,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 63. [A. Stachula, System obserwacyjno-meldunkowy i radiotechniczny na Pomorzu 1950–1980, Słupskie Studia Historyczne 9, 2001](https://polona.pl/preview/27d3dc4b-9836-45e7-97d5-62b74b4dfc8b) · PL  
    S. 218 (obraz 220): pod koniec 1956 r. kompania 8. pułku radiotechnicznego w Łękini. — Odczyt ze skanu · XII 2026
 
-64. [CIA/NPIC, przegląd zdjęć lotnisk, NPIC/R-144/63, 1963 (po angielsku, odtajnione)](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5) · DE  
+64. [CIA/NPIC, przegląd zdjęć lotnisk, NPIC/R-144/63, 1963 (po angielsku, odtajnione)](https://archive.org/details/cia-readingroom-document-cia-rdp78b04560a000600010061-5) · EN  
    „Penkuhl Airfield”, 1,5 mili morskiej na wschód–północny wschód od Pieniężnicy, betonowy pas 6628 na 258 stóp, bez samolotów. — Tekst rozpoznany maszynowo · XII 2026
 
 65. [Głos Pomorza, 31 VII 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857) · PL  
