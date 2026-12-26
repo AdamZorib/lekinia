@@ -26,7 +26,7 @@ Po 1354 roku wieś znika z dokumentów na ponad dwieście lat. Według Manfred
 
 ## 1454–1772 · Wieś od nowa
 
-### Dwieście talarów i osiem lat
+### Nowa wieś
 
 2 listopada 1598 roku starosta Stanisław Latalski sprzedał sołectwo „w nowej wsi Lancken”. Kupili je Martin Koneffke i Andres Kumißke. Zapłacili w gotówce dwieście [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) i dostali po trzy łany. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -36,7 +36,7 @@ Mieli znaleźć „dobrych miejscowych ludzi” na trzydzieści dwa łany. Przez
 
 Początek dokumentu dla dwóch sołtysów nowej wsi. Druk z 1935 roku. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Sołtysi mogli łowić w jeziorze małym sprzętem „na potrzeby swojego stołu”. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Minęły dwieście czterdzieści cztery lata, a warunek był prawie ten sam. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Sołtysi mogli łowić w jeziorze małym sprzętem „na potrzeby swojego stołu”. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Prawie taki sam warunek był już w dokumencie z 1354 roku. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Miód z pola
 
@@ -50,9 +50,11 @@ Zgoda Jana Weihera dla młynarza i Martina Kanthaka. Druk z 1935 roku. [13](h
 
 Nazwisko Kanthak wraca w tej kronice przez trzysta lat. Czy to zawsze była jedna rodzina, źródła nie mówią.
 
-### Gdzie mleć zboże
+### Kościół we wsi
 
 Kościół we wsi wymieniono w 1617 roku. Więcej o nim nie wiemy. Szesnaście lat później Łękinia należała już do parafii w Koczale. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) Łany plebańskie przypisano jednak w 1664 roku kościołowi w Pieniężnicy. [16](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Gdzie mleć zboże
 
 We wrześniu 1635 roku wojewoda Melchior Weiher umówił się z młynarzem z Hamru. Młynarz miał mleć poddanym z Łękini, [Pieniężnicy](https://adamzorib.github.io/pienieznica/) i [Brzezia](https://adamzorib.github.io/brzezie/) za pół zwykłej miarki. Każdy poddany oddawał za to zamkowi trzy korce żyta na rok. Młynarz płacił zamkowi trzydzieści złotych i tuczył dwa wieprze. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -78,7 +80,7 @@ Wydawca dokumentu ostrzegał, że to może być tylko szkic. Czy umowę podpisan
 
 ## 1772–1871 · Sześć zagród i trzy godziny
 
-### Przy pasku na mapie
+### Wieś przy granicy
 
 W 1789 roku wieś miała czternaście [dymów](https://adamzorib.github.io/czarne/slownik.html#dym). [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=262) Na mapie z około 1800 roku stoi w dwóch rzędach nad jeziorem. Granica Pomorza przechodzi tuż obok. [7](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_008_VIII_Baldenburg_1796-1802_600dpi_DRMC11178009.jpg) W 1822 roku podano 137 mieszkańców i czterech w królewskim młynie. [21](https://www.digitale-sammlungen.de/de/view/bsb10000947?page=70)
 
@@ -126,8 +128,6 @@ Zatrzymano sześć osób. Niektóre podejrzewano też o wcześniejsze próby ra
 
 Nie jest pewne, czy wojsko weszło właśnie do Łękini. Gazeta, którą tu streszczamy, pisze „Lanken”. [27](https://www.digitale-sammlungen.de/de/view/bsb10505452?page=1831) Inna berlińska gazeta z tego samego dnia i gazeta z Magdeburga piszą „Lonken”. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NAOVWIVQ5D7GZ7DIAC22IWGMK7TMYBOU?issuepage=4) [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5PVI4ZHL5COBO57CSGK7B7AFOTFLYEI?issuepage=2) Tak nazywało się [Łąkie](https://adamzorib.github.io/lakie/). Wszystkie trzy powtarzają najpewniej jedną wiadomość z biuletynu dla gazet. Przy przepisywaniu ktoś pomylił literę, ale nie wiemy kto.
 
-Spis z 1871 roku podaje, kto umiał czytać i pisać. Wśród mieszkańców, którzy skończyli dziesięć lat, umiało 215, a 64 nie. [34](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
-
 ### Łąki i pięć groszy
 
 W grudniu 1849 roku pruski sejm miał na liście prośbę z okolicy. Wysłali ją chałupnicy i komornicy z Łękini, Brzezia, Koczały i Hamru. Chcieli, żeby łąki oddawano temu, kto da najwięcej. [28](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598) Czyje to były łąki, druk nie podaje. Odpowiedzi nie znaleźliśmy. Dwa miesiące wcześniej Łękinia i pięć innych wsi prosiły sejm o ściółkę z królewskiego lasu. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7BERFJ4UCX5LLEOBSVHUO3XL2L6WHAES?issuepage=28) Więcej o tym jest w [kronice Bielska](https://adamzorib.github.io/bielsko/#sciolka1849).
@@ -156,13 +156,13 @@ Po polsku: pomóżcie, bracia! Prośba po gradzie w Łękini i okolicy. Gazeta
 
 „Pomóżcie, bracia!” Tak zaczynała się prośba, którą wydrukowały gazety w Królewcu i Kolonii. Podpisali ją między innymi proboszcz Gronau i rentmistrz Larz, urzędnik z [Białego Boru](https://adamzorib.github.io/bialy-bor/). [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7C3EDBZDXWDKTYI4U3Z4LOXOIQHEZYY?issuepage=4) [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3) Do końca grudnia przyszło 227 talarów. Straty oceniono urzędowo na 25 tysięcy. Pieniądze dostali najbiedniejsi z Łękini i z sąsiednich wsi. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY4VTQX62VDD7PFJTGC3PZYE7Q5LSHHE?issuepage=4)
 
-Jesienią, jak pisał proboszcz w proteście, ten sam Larz obiecywał młynarzowi dwieście talarów na szkody po gradzie. [35](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99) To niewiele mniej, niż komitet zebrał dla wszystkich. Chodziło o wybory. Opisujemy to w następnym rozdziale.
+Jesienią, jak pisał proboszcz w proteście, ten sam Larz obiecywał jednemu młynarzowi dwieście talarów. To niewiele mniej, niż komitet zebrał dla wszystkich. [35](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
 Grad wrócił 11 czerwca 1889 roku i znów zniszczył pola Łękini. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) Więcej jest w [kronice Koczały](https://adamzorib.github.io/koczala/#grad1889).
 
 ### „Nie wie, co ma robić”
 
-Johann Berndt miał młyn za wsią. W 1867 roku skarżył się w sejmie, że młynarz Pippow z dzisiejszego Sporysza dostaje drewno z lasów państwowych poniżej ceny. [33](https://www.digitale-sammlungen.de/de/view/bsb10517813?page=615) W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz, urzędnik z Białego Boru, namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [35](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
+Johann Berndt miał młyn za wsią. W 1867 roku skarżył się w sejmie, że młynarz Pippow z dzisiejszego Sporysza dostaje drewno z lasów państwowych poniżej ceny. [33](https://www.digitale-sammlungen.de/de/view/bsb10517813?page=615) W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz, ten sam, który podpisał prośbę po gradzie, namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [35](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
 Wieczorem 3 listopada Berndt powiedział proboszczowi, że każdy musi głosować według własnego przekonania. Rano Larz rozmawiał z nim znowu. Potem młynarz przyznał się Lietzowi, elektorowi z Łękini: „nie wie, co ma robić”. [35](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
@@ -192,6 +192,12 @@ Treichel był protestantem. Berliński dziennik katolików „Germania” zapyta
 
 Wiadomość o szkołach w Koczale i Łękini w berlińskiej „Germanii”. [86](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=9)
 
+### Jeden nauczyciel
+
+Spis z 1871 roku podaje, kto umiał czytać i pisać. Wśród mieszkańców, którzy skończyli dziesięć lat, umiało 215, a 64 nie. [34](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+W 1887 roku szkoła była katolicka. Wszystkich 98 uczniów miał pod opieką jeden człowiek, Anton Wienke. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up) Na początku 1896 roku uczył tu nadal nauczyciel Wienke, pewnie ten sam. W Koczale powstało wtedy stowarzyszenie katolickich nauczycieli i wybrano go do zarządu. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
+
 ### Pierwsze miejsce
 
 Karl Kaerger badał, kto jeździ co roku na roboty do Saksonii. W jego tabeli z 1890 roku dla powiatu człuchowskiego Łękinia stoi na pierwszym miejscu. Z 451 mieszkańców wyjeżdżało siedemdziesięciu czterech. Dochód z hektara tutejszej roli wyceniono w tej tabeli na mniej niż dwie marki. [42](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Słabą ziemią tłumaczono później, dlaczego tylu ludzi szukało tu pracy poza wsią. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
@@ -204,7 +210,7 @@ Niektórzy wyjeżdżali na dobre. Johann Peter Bork, syn gospodarza, opuścił k
 
 ### Młyn na sprzedaż
 
-W sierpniu 1891 roku Johann Berndt dał ogłoszenie do gazety. Był to młynarz, który osiemnaście lat wcześniej nie wiedział, jak głosować. Teraz sprzedawał wszystko: młyn wodny z tartakiem, pięćset mórg ziemi pod żyto, dwadzieścia mórg łąk, zwierzęta i całe zbiory. Miał ten młyn od trzydziestu pięciu lat. Powód podał jeden: „mój podeszły wiek”. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3)
+W sierpniu 1891 roku Johann Berndt dał ogłoszenie do gazety. Był to młynarz, który w 1873 roku nie wiedział, jak głosować. Teraz sprzedawał wszystko: młyn wodny z tartakiem, pięćset mórg ziemi pod żyto, dwadzieścia mórg łąk, zwierzęta i całe zbiory. Miał ten młyn od trzydziestu pięciu lat. Powód podał jeden: „mój podeszły wiek”. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3)
 
 ![Po trzydziestu pięciu latach](assets/mlyn-1891.webp)
 
@@ -236,7 +242,7 @@ Urząd unieważnia zezwolenie Erdmanna Spletta na handel z wozu. [50](https://w
 
 ### Nowa parafia
 
-W listopadzie 1899 roku gazeta napisała, że spełniło się „gorące życzenie” ewangelików w [Koczale](https://adamzorib.github.io/koczala/). Władze uznały ich samodzielną parafię. Miały do niej należeć także Łękinia i Hamer, a oprócz nich [Bielsko](https://adamzorib.github.io/bielsko/) i Dźwierzno. Pastor mieszkał w Koczale. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18)
+W listopadzie 1899 roku gazeta napisała, że spełniło się „gorące życzenie” ewangelików w [Koczale](https://adamzorib.github.io/koczala/). Władze uznały ich samodzielną parafię. Miały do niej należeć także Łękinia i Hamer, a oprócz nich [Bielsko](https://adamzorib.github.io/bielsko/) i Dźwierzno. Pastor mieszkał w Koczale. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18) Spis z 1895 roku już wcześniej przypisał tutejszych ewangelików do Koczały. [47](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 ![Nowa parafia](assets/u_parafia1899l.webp)
 
@@ -253,8 +259,6 @@ Po polsku: pierwsza posada nauczyciela. Lanken to dawna nazwa Łękini. [97](htt
 ### Przystanek
 
 Z północnego wschodu powiatu do najbliższej stacji było trzydzieści kilometrów i więcej. Tym rząd uzasadniał budowę kolei przez Koczałę. [51](https://www.digitale-sammlungen.de/de/view/bsb11853464?page=135) Na początku listopada 1898 roku gazeta opisała trasę. Przy [Bielsku](https://adamzorib.github.io/bielsko/) i Koczale napisała „Bahnhof”, czyli dworzec. Przy Łękini tego słowa nie ma. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2) W listopadzie 1901 roku szukano firmy, która wykopie studnie na nowych stacjach, także w Łękini. [52](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894) Od 1 listopada 1902 roku miały się tu zatrzymywać pociągi, ale tylko dla podróżnych. Towaru przystanek nie przyjmował. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) W 1905 roku dworzec liczono już jako osobną osadę. Stał tam jeden dom i mieszkało siedem osób. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
-
-W styczniu 1989 roku gazeta pisała, że kolej chce zamknąć linię z Miastka do Człuchowa. W Łękini zamknięto właśnie klub „Ruchu”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3879) Ostatni pociąg osobowy przejechał tą linią w połowie 1991 roku, a ostatni towarowy rok później. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
 
 ### Czterysta metrów obok toru
 
@@ -282,11 +286,7 @@ Gazeta z Monachium, 23 czerwca. [55](https://www.digitale-sammlungen.de/de/view
 
 ### Szkoła dla wszystkich
 
-W 1887 roku szkoła była katolicka. Wszystkich 98 uczniów miał pod opieką jeden człowiek, Anton Wienke. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
-
-Na początku 1896 roku uczył tu nadal nauczyciel Wienke, pewnie ten sam. W Koczale powstało wtedy stowarzyszenie katolickich nauczycieli i wybrano go do zarządu. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4)
-
-W 1927 roku do szkoły chodziło siedemdziesiąt jeden dzieci katolickich i siedmioro ewangelickich. Uczyły się razem, w trzech klasach. Nauczycieli było dwóch, po jednym z każdego wyznania. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+W 1927 roku do szkoły chodziło siedemdziesiąt jeden dzieci katolickich i siedmioro ewangelickich. Uczyły się razem, w trzech klasach. Nauczycieli było dwóch, po jednym z każdego wyznania. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) Czterdzieści lat wcześniej był tu jeden nauczyciel na 98 uczniów. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n125/mode/1up)
 
 ![Domy, jezioro, tory](assets/mapa1935.webp)
 
@@ -304,21 +304,21 @@ Opis gwary okolic Bobolic. Łękinia jest wśród wsi, w których mówiono „a
 
 Wieś ciągnęła się wzdłuż jednej drogi. Między nią a Koczałą było boisko. [8](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2068_Floetenstein_1935.jpg) W 1939 roku działały pięćdziesiąt trzy gospodarstwa. Wiele dziewcząt jeździło na sezon do fabryki konserw, a chłopcy do cegielni, czasem aż do Meklemburgii. [2](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/floetenstein)
 
+### Koniec wojny
+
 O latach 1933–1945 wiemy bardzo mało. Na początku marca 1945 roku wieś zajęła radziecka 19. armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji z tych dni nie znaleźliśmy. Na powojennej liście zaginionych jest rolnik Johann Schülke z Lanken, 42 lata, najpewniej stąd. Służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w marcu 1945 roku w Człuchowie. [85](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · Radar, myśliwce, pieczarki
-
-### Młyn w „Łąkach”
-
-W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam młyn wodny Edwarda Klemmera w miejscowości „Łąki, gm. Koczała”. [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) To najpewniej Łękinia, po niemiecku Lanken. Pod koniec 1895 roku młyn wodny miał Carl Kaun. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) Kiedy przeszedł do Klemmera, nie wiemy.
 
 ### Trzy nazwy
 
 Nowi mieszkańcy dostali wieś z nową nazwą. Urzędowy spis z kwietnia 1947 roku podał Łękinia. We wrześniu ktoś zapisał jeszcze Łękinie albo Łąki. Została Łękinia. [59](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) [62](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu mieszkały tu czterdzieści dwie rodziny polskie i dwadzieścia pięć ukraińskich, przesiedlonych w akcji „Wisła”. [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-W 1972 roku stały tu jeszcze domy z bali, z dużą izbą paradną i alkową dla starych rodziców. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71980)
-
 Latem 1947 roku urząd na nowo podzielił powiat między kominiarzy. Łękinię odłączono od reszty gminy i przydzielono do okręgu z Czarnem i Białym Borem. [60](https://polona.pl/preview/0452f966-5e9d-4b8d-b8df-72f002575d4b)
+
+### Młyn w „Łąkach”
+
+W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam młyn wodny Edwarda Klemmera w miejscowości „Łąki, gm. Koczała”. [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) To najpewniej Łękinia, po niemiecku Lanken. Pod koniec 1895 roku młyn wodny miał Carl Kaun. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) Kiedy przeszedł do Klemmera, nie wiemy.
 
 ### Pułk w wagonach
 
@@ -328,6 +328,10 @@ Na przełomie kwietnia i maja 1969 roku przyjechał tu cały pułk myśliwski 
 
 Z tego lotniska korzystała też eskadra holownicza z Redzikowa. Jeden z jej samolotów, LiM-5, stoi najpewniej na cokole w Miastku. [89](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66599) Kto i kiedy zbudował lotnisko, nie ustaliliśmy.
 
+### Ostatni pociąg
+
+W styczniu 1989 roku gazeta pisała, że kolej chce zamknąć linię z Miastka do Człuchowa. W Łękini zamknięto właśnie klub „Ruchu”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3879) Ostatni pociąg osobowy przejechał tą linią w połowie 1991 roku, a ostatni towarowy rok później. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) O budowie kolei piszemy przy przystanku.
+
 ### Koszary na sprzedaż
 
 W październiku 1995 roku wojsko jeszcze było w Łękini. Miało dać grochówkę na zjazd niepełnosprawnych w Miastku. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) W listopadzie 2000 roku dawny konserwator koszar mówił, że jednostkę zlikwidowano trzy lata wcześniej, czyli najpewniej około 1997 roku. Co to była za jednostka, gazeta nie napisała. Kotłownię wyremontowano rok przed likwidacją za prawie 200 tysięcy złotych. Od trzech lat nikt jej nie używał. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
@@ -336,31 +340,31 @@ Koszary to było osiem budynków na niecałych dwóch hektarach. Od września 19
 
 „Przed zlikwidowaniem jednostki żyło nam się zupełnie inaczej”, mówił sołtys. Ludzie wynajmowali kwatery rodzinom żołnierzy. Sklepy miały większe obroty, we wsi były dyskoteki i łatwiej było o pracę. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
 
-### Odporne świnie
+### Chlewnia i ośrodek
 
-W marcu 2001 roku mieszkańcy spotkali się z wójtem. Były dwa tematy: wielka chlewnia i ośrodek dla uzależnionych w dawnych koszarach. Część ludzi bała się, że do ośrodka przyjadą zakażeni HIV, i wolała już świnie. Są odporne na AIDS, komentowano na sali. Chlewni też się bano, bo oznaczała zapach i ciężarówki. Kiedy takie przejeżdżają, mówił jeden z mężczyzn, „grzejniki aż podskakują”. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) Wójt mówił o skandalu. Koszary wyceniono na ponad 1,8 miliona złotych, a sprzedano za pięćdziesiąt tysięcy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
+W marcu 2001 roku mieszkańcy spotkali się z wójtem. Były dwa tematy: wielka chlewnia i ośrodek dla uzależnionych w dawnych koszarach. Część ludzi bała się, że do ośrodka przyjadą zakażeni HIV, i wolała już świnie. Są odporne na AIDS, komentowano na sali. Chlewni też się bano, bo oznaczała zapach i ciężarówki. Kiedy takie przejeżdżają, mówił jeden z mężczyzn, „grzejniki aż podskakują”. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) Wójt mówił o skandalu. Koszary wyceniono na ponad 1,8 miliona złotych, a sprzedano za pięćdziesiąt tysięcy. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577) Kilka miesięcy wcześniej gazeta podawała cenę wyjściową 680 tysięcy. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
 
 Wójt był przeciw ośrodkowi, ale po dwóch tygodniach zmienił zdanie. Dziesięciu z dwunastu obecnych radnych zagłosowało za zmianą planu, która na to pozwalała. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67579) „Ostatecznie powstała zarówno ferma, i ośrodek”, napisała gazeta pod koniec roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) Pierwsi pacjenci przyjechali 4 marca 2002 roku. Jesienią trzydziestu ochotników z Ameryki przez tydzień robiło z żołnierskich sal małe pokoje. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Leczyło się tu wtedy osiemnaście osób. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Dziesięć lat później ośrodek działał nadal. [6](https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_16%E2%80%93ty_Zjazd_Absolwent%C3%B3w_Teen_Challenge.JPG)
 
 Na początku stycznia 2002 roku wójt gminy opowiadał o jeszcze jednym planie. Gnojowica z fermy w Łękini miała płynąć rurociągiem do Koczały. Tam powstałby z niej gaz, a z gazu prąd i ciepło dla osiedla. Budowę chciano zacząć latem. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377) W 2009 roku otwarto w Koczale wytwórnię prądu z biogazu. Pisze o niej [kronika Koczały](https://adamzorib.github.io/koczala/#dunczyk). Czy to ten sam plan i czy powstał rurociąg z Łękini, nie sprawdziliśmy.
 
-### Śmigłowiec nie był potrzebny
-
-W poniedziałek 14 kwietnia 2003 roku zapalił się młody las w Łękini. Zaczęło się od iskry z urządzenia do wypalania drewna. Zagrożonych było kilkaset hektarów lasu, więc strażacy wezwali śmigłowiec. Opanowali ogień, zanim doleciał. Spaliło się kilka hektarów poszycia. Gazeta pisała, że większość sadzonek pewnie da się uratować. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546)
-
-### Pieczarki startują
+### Olej, podatek i pieczarki na lotnisku
 
 Na opuszczonym lotnisku odbarwiano olej opałowy i sprzedawano go jako paliwo do samochodów. Pod koniec listopada 2001 roku wykryła to policja z Człuchowa. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67378) Olej opałowy barwiono na czerwono, bo był tańszy. Kto usunął kolor, mógł go sprzedać drożej. Gazeta pisała o ponad sześciu milionach złotych. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67378) W 2005 roku stanęło za to przed sądem jedenaście osób. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) Wyroku nie sprawdziliśmy.
 
 Spierano się też o podatek. Gmina [Rzeczenica](https://adamzorib.github.io/rzeczenica/) pobrała go od wojskowej agencji za około trzysta hektarów lotniska. W 2005 roku miała oddać 188 tysięcy złotych. Gmina Koczała nic nie pobrała, więc nie miała czego oddawać. „Woleliśmy się nie wychylać”, powiedział jej wójt. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
 
-Potem przyszły grzyby. W hangarach po myśliwcach rosły pieczarki, które trafiały do Holandii i Belgii. „Pieczarki startują z lotniska”, napisała gazeta w 2007 roku. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Najpewniej prowadziła je spółka Pomeranian Mushrooms z Pieniężnicy. Upadła, a w styczniu 2020 roku ogłoszono plan ostatniego podziału jej majątku. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
+Potem przyszły grzyby. W hangarach po myśliwcach rosły pieczarki, które trafiały do Holandii i Belgii. „Pieczarki startują z lotniska”, napisała gazeta w 2007 roku. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Hodowlę prowadziła najpewniej spółka Pomeranian Mushrooms z Pieniężnicy. Upadła, a w styczniu 2020 roku ogłoszono plan ostatniego podziału jej majątku. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66594)
+
+### Śmigłowiec nie był potrzebny
+
+W poniedziałek 14 kwietnia 2003 roku zapalił się młody las w Łękini. Zaczęło się od iskry z urządzenia do wypalania drewna. Zagrożonych było kilkaset hektarów lasu, więc strażacy wezwali śmigłowiec. Opanowali ogień, zanim doleciał. Spaliło się kilka hektarów poszycia. Gazeta pisała, że większość sadzonek pewnie da się uratować. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546)
 
 ### Stół do tenisa
 
 W czerwcu 2007 roku gazeta podała, że Łękinia dostanie z fundacji 2600 złotych na wakacje dla dzieci. Do konkursu zgłoszono 750 projektów, wybrano 181. Zaplanowano dziesięć dni zajęć w świetlicy. Był tam stół do tenisa i gry. „Rodziców często nie stać na opłacenie swoim dzieciom obozów i kolonii”, tłumaczyli autorzy projektu. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
 
-Pod koniec tego samego roku czterech tenisistów z Łękini wygrało turniej w gminie Koczała. Grały w nim cztery sołectwa. Gazeta zauważyła, że rok wcześniej też nie było na nich silnych. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
+Pod koniec tego samego roku czterech tenisistów z Łękini wygrało turniej w gminie Koczała. Grały w nim cztery sołectwa. Według gazety rok wcześniej też byli najlepsi. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
 
 ### Pożar na niby
 
@@ -368,17 +372,17 @@ Pod koniec tego samego roku czterech tenisistów z Łękini wygrało turniej w�
 
 ### Plaża i bociany
 
-Wiosną 2009 roku mieszkańcy oczyścili dwieście metrów brzegu jeziora. Pięć tysięcy złotych dał Poldanor, ta sama firma, która planowała chlewnię. Reszta to była ich praca. Zrobili zjazd do plaży, postawili stoły i na koniec zapalili ognisko. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) Rok później, w czerwcu, przeszła nawałnica. Zerwała część dachu i strąciła gniazdo bocianów. Dwa młode zginęły, a matka była ranna. Jedną stodołę trzeba było rozebrać. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
+Wiosną 2009 roku mieszkańcy oczyścili dwieście metrów brzegu jeziora. Pięć tysięcy złotych dał Poldanor, ta sama firma, która planowała chlewnię. Reszta to była ich praca. Zrobili zjazd do plaży, postawili stoły i na koniec zapalili ognisko. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354) Rok później, w czerwcu, przeszła nad wsią nawałnica. Zerwała część jednego z dachów i strąciła gniazdo bocianów. Dwa młode zginęły, a matka była ranna. Jedną stodołę trzeba było rozebrać. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82631)
 
 ### Budynki z galerią
 
-W 2010 roku mieszkańcy spisali, co jest we wsi. Domy stoją przeważnie po zachodniej stronie drogi, bo po wschodniej jest stromy brzeg jeziora. Wiele z nich zbudowano z drewna, w XIX wieku i na początku XX. Zachowały się też budynki gospodarcze z małą galerią. Plan nazywa je wyjątkowymi w tej okolicy. [84](https://koczala-bip2.alfatv.pl/pobierz/783)
+W 2010 roku mieszkańcy spisali, co jest we wsi. Domy stoją przeważnie po zachodniej stronie drogi, bo po wschodniej jest stromy brzeg jeziora. Wiele z nich zbudowano z drewna, w XIX wieku i na początku XX. [84](https://koczala-bip2.alfatv.pl/pobierz/783) W 1972 roku stały tu jeszcze domy z bali, z dużą izbą paradną i alkową dla starych rodziców. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71980) Zachowały się też budynki gospodarcze z małą galerią. Plan nazywa je wyjątkowymi w tej okolicy. [84](https://koczala-bip2.alfatv.pl/pobierz/783)
 
 Na liście jest także nieczynny cmentarz ewangelicki, ruiny starego młyna i kapliczka przy drodze, miejsce majowych modlitw. Wodociąg wieś dostała dopiero w 2002 roku. [84](https://koczala-bip2.alfatv.pl/pobierz/783)
 
 Do sołectwa należy też Dźwierzno. W XIX wieku był tam kościół i folwark. Pod koniec 2009 roku mieszkało tam trzynaście osób. Z dawnej wsi został budynek szkoły z 1902 roku, przerobiony na dom, i cmentarz niedaleko jeziora. [84](https://koczala-bip2.alfatv.pl/pobierz/783)
 
-### Jakby była niedziela
+### Obwodnica
 
 W czerwcu 2010 roku skończono obwodnicę. Budowano ją od kwietnia. Droga dla ciężarówek omija wieś od zachodu. „Przez te ciężarówki pękały nam domy”, mówiła członkini rady sołeckiej. Wszyscy dziwili się, że tak mała miejscowość ma własną obwodnicę. Rowerzystów tiry „zdmuchiwały z drogi”. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
@@ -418,8 +422,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 XII 1849** — Prośba o łąki w pruskim sejmie. [28](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=598)
 
-**1854** — Pięć groszy dla Sępólna. [30](https://www.digitale-sammlungen.de/de/view/bsb10014926?page=293)
-
 **3 VII 1866** — Podoficer Hinz ranny pod Sadową. [32](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=153)
 
 **30 VII 1873** — Grad niszczy zboże w Łękini i okolicy. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7C3EDBZDXWDKTYI4U3Z4LOXOIQHEZYY?issuepage=4)
@@ -436,25 +438,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1891** — Johann Berndt chce sprzedać młyn po 35 latach. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3)
 
-**III 1894** — Szkoła dostaje nowego inspektora. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_074_246762/page/n4)
-
 **1895** — 519 mieszkańców, najwięcej w dziejach. [47](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 **V 1895** — Sołtys Johann Lietz wraca na urząd. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n5)
-
-**15 V 1897** — Urząd unieważnia patent Erdmanna Spletta. [50](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
 
 **XII 1897** — Urząd ogłasza scalenie gruntów pod zalesienie. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11)
 
 **XI 1898** — Gazeta opisuje trasę przyszłej kolei. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2)
 
 **XI 1899** — Gazeta: Łękinia ma należeć do nowej ewangelickiej parafii w Koczale. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O733EG6DNTFJTBP6MCEK7DMFDQKLKKNV?issuepage=18)
-
-**1 VI 1900** — Wolna pierwsza posada nauczyciela. [97](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=246)
-
-**I 1901** — Młynarz, najpewniej z Łękini, na liście przysięgłych w Chojnicach. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XYX6BWEM32ZHGPQ63PAQZIKAILJZDV?issuepage=2)
-
-**XI 1901** — Przetarg na studnie na stacjach nowej kolei, także w Łękini. [52](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894)
 
 **1 XI 1902** — Zapowiedziane otwarcie przystanku dla podróżnych. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
 
@@ -476,23 +468,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1969** — Pułk z Redzikowa na zapasowym lotnisku. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68857)
 
-**1991** — Ostatnie pociągi. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+**1991** — Ostatni pociąg osobowy. Rok później przejeżdża ostatni towarowy. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
+
+**ok. 1997** — Wojsko odchodzi z koszar. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
 
 **XI 2000** — Gazeta o koszarach, których nikt nie chce kupić. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
 
 **III 2001** — Zebranie o chlewni i ośrodku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67577)
 
-**I 2002** — Plan rurociągu z gnojowicą do Koczały. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67377)
-
 **4 III 2002** — Pierwsi pacjenci ośrodka. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+**2002** — Wieś dostaje wodociąg. [84](https://koczala-bip2.alfatv.pl/pobierz/783)
 
 **14 IV 2003** — Pożar młodego lasu. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546)
 
 **2007** — Pieczarki w hangarach po myśliwcach. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043)
-
-**XII 2007** — Gazeta: Łękinia wygrywa turniej tenisa stołowego sołectw. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
-
-**14 V 2008** — Strażacy ćwiczą gaszenie lasu. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509)
 
 **V 2009** — Mieszkańcy kończą porządki nad jeziorem. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82354)
 
