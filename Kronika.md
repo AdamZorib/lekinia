@@ -210,6 +210,14 @@ Z północnego wschodu powiatu do najbliższej stacji było trzydzieści kilome
 
 Na początku czerwca 1907 roku mocno padało. Między stacjami Łękinia i Koczała woda podmyła tor. Trzy ostatnie wagony pociągu osobowego wypadły z szyn. Wagon pocztowy jechał około 400 metrów obok toru i mocno się uszkodził. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599315/page/n1) O rannych gazeta nie pisze.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 80 wpisów z miejscem Lanken w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Lauken. To 63 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 14 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [92](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Johann Kanthak, Karl Schennemann, Hermann Mix. Z 1917 roku: Markus Arndt, Johann Jahnke, Bernhard Flatow, Erdmann Lietz, Franz Lietz, Johann Mix. Z 1918 roku: Robert Braun, Albert Schulz, Franz Klemp, Wilhelm Mix, Bruno Klemp. Przy nazwiskach Hermann Mix i Erdmann Lietz późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [92](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Albert Schulz był na listach cztery razy, za pierwszym razem jako Schulz II. W listopadzie 1915, w sierpniu 1916 i w lipcu 1917 roku był ranny. W czerwcu 1918 roku podano, że nie żyje. [92](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Dom przy torach
 
 ### Piorun
@@ -351,6 +359,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1901** — Przetarg na studnie na stacjach nowej kolei, także w Łękini. [51](https://www.digitale-sammlungen.de/de/view/bsb12041618?page=1894)
 
 **VI 1907** — Trzy wagony pociągu osobowego wypadają z szyn. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599315/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 14 nazwiskach słowo „nie żyje”. [92](https://doi.org/10.5281/zenodo.18330751)
 
 **VI 1926** — Piorun zabija córkę kolejarza. [54](https://www.digitale-sammlungen.de/de/view/bsb00085865?page=1256)
 
@@ -809,6 +819,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [„Der Gesellige”, Grudziądz, nr 107, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n5) · DE  
    Wiadomość znad pomorskiej granicy z 5 maja: sołtys Lietz znowu na urzędzie — Odczyt ze skanu · XII 2026
+
+92. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 80 wpisów z miejscem Lanken, Kreis Schlochau, 63 różne nazwiska z imieniem, 14 ze słowem „tot”. Także z przekręconą nazwą, na przykład Lauken. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
