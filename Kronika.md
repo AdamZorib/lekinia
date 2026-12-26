@@ -300,6 +300,10 @@ O latach 1933–1945 wiemy bardzo mało. Na początku marca 1945 roku wieś za
 
 ## Od 1945 · Radar, myśliwce, pieczarki
 
+### Młyn w „Łąkach”
+
+W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam młyn wodny Edwarda Klemmera w miejscowości „Łąki, gm. Koczała”. [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) To najpewniej Łękinia, po niemiecku Lanken. Pod koniec 1895 roku młyn wodny miał Carl Kaun. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) Kiedy przeszedł do Klemmera, nie wiemy.
+
 ### Trzy nazwy
 
 Nowi mieszkańcy dostali wieś z nową nazwą. Urzędowy spis z kwietnia 1947 roku podał Łękinia. We wrześniu ktoś zapisał jeszcze Łękinie albo Łąki. Została Łękinia. [59](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) [62](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu mieszkały tu czterdzieści dwie rodziny polskie i dwadzieścia pięć ukraińskich, przesiedlonych w akcji „Wisła”. [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
@@ -447,6 +451,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 V 1927** — Wspólna szkoła, 78 dzieci. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
 **III 1945** — Wieś zajmuje 19. armia. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**15 III 1947** — Młyn wodny, najpewniej z Łękini, na wykazie przedsiębiorstw, które przejmuje państwo. [118](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 **14 IX 1947** — 42 rodziny polskie i 25 ukraińskich. [61](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -985,6 +991,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, 23 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) · PL  
    Koniec linii Człuchów–Przechlewo–Słosinko: ostatni pociąg osobowy w połowie 1991 roku, ostatni towarowy rok później. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4153: młyn wodny, „Łąki, gm. Koczała”, Klemmer Edward. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
