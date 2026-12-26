@@ -134,6 +134,20 @@ Zabici i ranni z 61. pułku piechoty. Hinz z Łękini jest na dole. [31](http
 
 ## 1871–1918 · Siedemdziesięciu czterech w drodze
 
+### Grad o szóstej wieczorem
+
+30 lipca 1873 roku, około szóstej wieczorem, przyszła nad Łękinię burza z ulewą i gradem. Woda wmyła większość zboża w piasek. Co zostało na polu, było „dosłownie wymłócone”. Ucierpiały też Hamer, [Bielsko](https://adamzorib.github.io/bielsko/) i część pól [Koczały](https://adamzorib.github.io/koczala/). Poza trzema większymi właścicielami nikt nie był ubezpieczony. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7C3EDBZDXWDKTYI4U3Z4LOXOIQHEZYY?issuepage=4) [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3)
+
+![„Helfet Brüder!”](assets/u_grad1873.webp)
+
+Po polsku: pomóżcie, bracia! Prośba po gradzie w Łękini i okolicy. Gazeta z Kolonii, 11 sierpnia 1873. Podpisów komitetu tu nie widać. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7C3EDBZDXWDKTYI4U3Z4LOXOIQHEZYY?issuepage=4)
+
+„Pomóżcie, bracia!” Tak zaczynała się prośba, którą wydrukowały gazety w Królewcu i Kolonii. Podpisali ją między innymi proboszcz Gronau i rentmistrz Larz, urzędnik z [Białego Boru](https://adamzorib.github.io/bialy-bor/). [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7C3EDBZDXWDKTYI4U3Z4LOXOIQHEZYY?issuepage=4) [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3) Do końca grudnia przyszło 227 talarów. Straty oceniono urzędowo na 25 tysięcy. Pieniądze dostali najbiedniejsi z Łękini i z sąsiednich wsi. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY4VTQX62VDD7PFJTGC3PZYE7Q5LSHHE?issuepage=4)
+
+Jesienią, jak pisał proboszcz w proteście, ten sam Larz obiecywał młynarzowi dwieście talarów na szkody po gradzie. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99) To niewiele mniej, niż komitet zebrał dla wszystkich. Chodziło o wybory. Opisujemy to w następnym rozdziale.
+
+Grad wrócił 11 czerwca 1889 roku i znów zniszczył pola Łękini. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) Więcej jest w [kronice Koczały](https://adamzorib.github.io/koczala/#grad1889).
+
 ### „Nie wie, co ma robić”
 
 Johann Berndt miał młyn za wsią. W 1867 roku skarżył się w sejmie, że młynarz Pippow z dzisiejszego Sporysza dostaje drewno z lasów państwowych poniżej ceny. [32](https://www.digitale-sammlungen.de/de/view/bsb10517813?page=615) W 1873 roku został elektorem, czyli jednym z ludzi, którzy mieli wybrać posła. Obiecał, że poprze katolickie Centrum. Co było dalej, opisał proboszcz Gronau w proteście. Przed wyborami rentmistrz Larz, urzędnik z Białego Boru, namawiał go, żeby zagłosował na landrata von Ovena. Obiecywał dwieście talarów na szkody po gradobiciu. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
@@ -193,6 +207,8 @@ Do wiosny 1894 roku szkoły w Łękini pilnował Sylvester z [Białego Boru](h
 ### Las wraca
 
 Część ziemi przeszła do lasów państwowych. W latach 1894–1896 odłączono od gminy trzy działki i przyłączono je do nadleśnictw. Należały do kupca Lefevre, Johanna Josepha Kanthacka i młynarza Kauna. Razem miały prawie 189 hektarów. [44](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=792) [47](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=409) [48](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=508) W 1895 roku wieś miała 519 mieszkańców. Więcej nie naliczono nigdy. [46](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+W 1897 roku urząd scalał grunty Łękini, czyli łączył rozrzucone kawałki pól w większe. W wykazie zapisano cel: zalesienie. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11)
 
 ### Sołtys wraca
 
@@ -358,11 +374,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 VII 1866** — Podoficer Hinz ranny pod Sadową. [31](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=153)
 
+**30 VII 1873** — Grad niszczy zboże w Łękini i okolicy. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7C3EDBZDXWDKTYI4U3Z4LOXOIQHEZYY?issuepage=4)
+
 **XI 1873** — Młynarz Berndt głosuje w wyborach posła. [34](https://www.digitale-sammlungen.de/de/view/bsb11177520?page=99)
 
 **11 VII 1879** — List gończy za Albertem Kanthakiem. [37](https://www.digitale-sammlungen.de/de/view/bsb11381288?page=474)
 
 **1881** — Szkoła dostaje protestanckiego inspektora. [38](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=863) [84](https://www.digitale-sammlungen.de/de/view/bsb11459103?page=9)
+
+**11 VI 1889** — Drugi wielki grad. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8)
 
 **1890** — Łękinia pierwsza w tabeli wyjazdów do Saksonii. [41](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
@@ -375,6 +395,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1895** — Sołtys Johann Lietz wraca na urząd. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n5)
 
 **15 V 1897** — Urząd unieważnia patent Erdmanna Spletta. [49](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=228)
+
+**XII 1897** — Urząd ogłasza scalenie gruntów pod zalesienie. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11)
 
 **XI 1898** — Gazeta opisuje trasę przyszłej kolei. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_256_259317/page/n2)
 
@@ -868,6 +890,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 IV 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546) · PL  
    S. 3, „Bardzo gorąca wiosna”: pożar młodnika w Łękini. Dzień obliczony: poniedziałek przed piątkiem 18 kwietnia — Odczyt ze skanu · XII 2026
+
+99. [„Kölnische Zeitung”, 11 VIII 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H7C3EDBZDXWDKTYI4U3Z4LOXOIQHEZYY?issuepage=4) · DE  
+   S. 4. „Helfet Brüder!”: prośba o pomoc po gradzie z 30 lipca 1873 w Łękini i okolicy — Odczyt ze skanu · XII 2026
+
+100. [„Königsberger Hartungsche Zeitung”, 9 VIII 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y5K6KXI4LSROHQQ47F2P4ZHXVMG5O4CN?issuepage=3) · DE  
+   S. 3. Ta sama prośba w gazecie z Królewca — Odczyt ze skanu · XII 2026
+
+101. [„Kölnische Zeitung”, 6 I 1874](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY4VTQX62VDD7PFJTGC3PZYE7Q5LSHHE?issuepage=4) · DE  
+   S. 4. Rozliczenie z 29 grudnia 1873: 227 talarów datków, szkoda 25 000 talarów. Brzeg strony w zagięciu — Odczyt ze skanu · XII 2026
+
+102. [„Kölnische Zeitung”, 25 VII 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GT55BBCSIECXTMXITPVR25UQDVQ323PL?issuepage=8) · DE  
+   S. 8. Prośba komitetu z 12 lipca 1889 o pomoc po gradzie w Koczale i Łękini — Odczyt ze skanu · XII 2026
+
+103. [„Deutscher Reichsanzeiger und Preußischer Staatsanzeiger”, 28 XII 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZMZY6TKIMID6BV2SZEPBFPU5L7457CD?issuepage=11) · DE  
+   S. 11. Wykaz scaleń gruntów. Przy Łękini dopisek: „zwecks Aufforstung”, czyli pod zalesienie — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
