@@ -10,6 +10,8 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 16 listopada 1354 roku wielki mistrz Winrich von Kniprode był w [Człuchowie](https://adamzorib.github.io/czluchow/). Nadał tam szesnaście [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „naszemu wiernemu” Klausowi Prusowi i jego bratankom. Byli to Petir, Cuniken, Mylos, Walther, Meynken i Hankin. W zamian mieli służyć zbrojnie na wyprawach i pomagać przy budowie zamków. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-48)
+
 Za ziemię oddawano zwykle zboże. Tu mistrz zrobił wyjątek. „Und wenne ouch der ackir do-selbins cranck ist”, zapisał pisarz: ponieważ rola jest tam chora. Słowo „cranck” znaczyło wtedy przede wszystkim „słaba, licha”. Wystarczyło dawać z łanu [korzec](https://adamzorib.github.io/czarne/slownik.html#szefel) owsa na świętego Marcina. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Zcu Lankyn”](assets/przywilej1354.webp)
@@ -218,6 +220,14 @@ Johann Berndt ogłasza sprzedaż młyna pod Łękinią, sierpień 1891 roku. [9
 
 Rok później wciąż był w młynie i szukał czeladnika, „zdatnego i trzeźwego”. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_190_245942) Pod koniec 1895 roku młyn miał już Carl Kaun. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_296_257634) Pod koniec stycznia 1901 roku gazeta wydrukowała listę przysięgłych. Byli to mieszkańcy okolicy, którzy od 4 lutego mieli w Chojnicach rozstrzygać o winie oskarżonych. Jest na niej młynarz „Kann” z Łękini, najpewniej właśnie Kaun. Powiatu nie podano. Zapowiedziano też głośny proces [Moritza Lewy’ego](https://adamzorib.github.io/brzezno/#proces), Żyda z Chojnic, o fałszywe zeznanie. Czy młynarz sądził akurat jego, nie wiemy. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XYX6BWEM32ZHGPQ63PAQZIKAILJZDV?issuepage=2) W maju 1903 roku Karl Kaun był w pierwszym zarządzie kasy oszczędności i pożyczek w [Koczale](https://adamzorib.github.io/koczala/). Razem z nim zasiadał tam gospodarz Martin Bork z Łękini. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPKWLGHGU3XTT7KLWMTU2KZSQXRTSSUC?issuepage=24)
 
+### Muzykant w śniegu
+
+Pod koniec 1892 roku na drodze między Łękinią a [Koczałą](https://adamzorib.github.io/koczala/) znaleziono w śniegu ciało muzykanta. Nazywał się Ducks i miał sparaliżowane stopy. Gazeta napisała, że najpewniej zamarzł. Coś jednak wskazywało na napad rabunkowy. Dlatego wystąpiono o sekcję zwłok, czyli zbadanie, od czego umarł. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_307_246067/page/n2) Co wykazała, nie wiemy.
+
+![„Im Schnee gefunden”](assets/u_ducks1892.webp)
+
+Po polsku: znaleziony w śniegu. Wiadomość z powiatu człuchowskiego z 29 grudnia 1892 roku. „Lanken” to Łękinia, „Flötenstein” to Koczała. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_307_246067/page/n2)
+
 ### Były burmistrz
 
 Do wiosny 1894 roku szkoły w Łękini pilnował Sylvester z [Białego Boru](https://adamzorib.github.io/bialy-bor/). Był kiedyś burmistrzem, najpewniej właśnie tam. W marcu gazeta podała, że urząd zwolnił go z tego zadania. Szkołę wziął pod opiekę powiatowy inspektor Kathlun z [Przechlewa](https://adamzorib.github.io/przechlewo/). [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_074_246762/page/n4) Dlaczego, nie napisano.
@@ -360,6 +370,8 @@ Potem przyszły grzyby. W hangarach po myśliwcach rosły pieczarki, które tra
 
 W poniedziałek 14 kwietnia 2003 roku zapalił się młody las w Łękini. Zaczęło się od iskry z urządzenia do wypalania drewna. Zagrożonych było kilkaset hektarów lasu, więc strażacy wezwali śmigłowiec. Opanowali ogień, zanim doleciał. Spaliło się kilka hektarów poszycia. Gazeta pisała, że większość sadzonek pewnie da się uratować. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74546)
 
+Leśnictwo Łękinia ma dziś ponad 1600 hektarów. Dużą część zajmują młode drzewa, posadzone na trzystu hektarach dawnych pól. Leśnicy sprawdzają na nich, jak najlepiej przygotować ziemię i jakie gatunki sadzić obok siebie. Jeziora Łękińskie i Przyłękińskie łączy kanał. W 2000 roku zbudowano na nim sztuczny zbiornik, który zatrzymuje wodę. [123](https://niedzwiady.szczecinek.lasy.gov.pl/lesnictwa)
+
 ### Stół do tenisa
 
 W czerwcu 2007 roku gazeta podała, że Łękinia dostanie z fundacji 2600 złotych na wakacje dla dzieci. Do konkursu zgłoszono 750 projektów, wybrano 181. Zaplanowano dziesięć dni zajęć w świetlicy. Był tam stół do tenisa i gry. „Rodziców często nie stać na opłacenie swoim dzieciom obozów i kolonii”, tłumaczyli autorzy projektu. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
@@ -437,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1890** — Łękinia pierwsza w tabeli wyjazdów do Saksonii. [42](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **VIII 1891** — Johann Berndt chce sprzedać młyn po 35 latach. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_179_245748/page/n3)
+
+**XII 1892** — Gazeta pisze o muzykancie znalezionym w śniegu. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_307_246067/page/n2)
 
 **1895** — 519 mieszkańców, najwięcej w dziejach. [47](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
@@ -1012,6 +1026,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 121. [„Dziennik Człuchowski”, 23 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82509) · PL  
    „Las się palił na niby”: ćwiczenia strażaków koło Łękini 14 maja. — Tekst rozpoznany maszynowo · XII 2026
 
+122. [„Der Gesellige”, Grudziądz, nr 307, 31 XII 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_307_246067/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 29 grudnia: ciało muzykanta Ducksa na drodze między Łękinią a Koczałą. — Odczyt ze skanu · XII 2026
+
+123. [Nadleśnictwo Niedźwiady, strona o leśnictwach](https://niedzwiady.szczecinek.lasy.gov.pl/lesnictwa) · PL  
+   Leśnictwo Łękinia: powierzchnia, lasy na dawnych polach, jeziora i zbiornik z 2000 roku. — Strona internetowa · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Dokumenty z lat 1354–1696 znamy z wydań drukowanych, nie z oryginałów. Teksty niemieckie i łacińskie omówiono po polsku. Część wiadomości o latach międzywojennych podajemy za stroną, która streszcza książkę Manfreda Vollacka. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Dokumenty z lat 1354–1696 znamy z wydań drukowanych, nie z oryginałów. Teksty niemieckie i łacińskie omówiono po polsku. Część wiadomości o latach międzywojennych podajemy za stroną, która streszcza książkę Manfreda Vollacka. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Łękini, w: Ziemia Czarne, https://adamzorib.github.io/lekinia/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
